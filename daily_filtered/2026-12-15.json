@@ -1,0 +1,1653 @@
+{
+  "date": "2026-12-15",
+  "count": 119,
+  "generated_at": "2026-12-14T16:33:20.794305+00:00",
+  "items": [
+    {
+      "title": "快手可灵视频模型 Kling 4.5 Preview 发布：45 秒直出、新增样片模式，会员抢先体验",
+      "url": "https://www.ithome.com/1/041/808.htm",
+      "summary": "IT之家 12 月 14 日消息，快手可灵 AI 今晚宣布，可灵视频模型 Kling 4.5 Preview 面向会员开放体验，并向部分企业客户与开发者开放 API 接入，同时支持 MCP 和 CLI 调用。 据介绍，Kling 4.5 Preview 的核心亮点如下： 45 秒直出，理解与叙事能力进阶： 一次最长生成 45 秒，铺垫、推进、转折都放得下。理解力也更强：16,000 token 的提示词同时安排镜头顺序、画面特征、人物动作和叙事节奏，也能照着执行；没写到的部分，模型会在不跑偏的前提下自己补。有脚本或分镜的企业用户，可用 API 的「精准模式」把自己的提示词能力用满。 大场面稳得住，细微情绪演得出： 高速运动与大幅动作连贯展开，跟拍、环绕、穿行等复杂运镜保持稳定，让大场面既有冲击力，关键动作也看得清。角色的情绪通过眼神、语气和动作逐步展开，对手戏中的倾听、停顿与回应自然衔接。 对白、音乐和音效全面升级，语种与口音大幅扩展： 多语种对白口型贴合、语气自然、情绪鲜明；配乐风格多元，既能烘托细腻情绪，也能带动大场面；环境声与动作音效层次分明，营造真实的空间感，让关键瞬间更具冲击力。 新增「样片模式」： 支持先用 480p 样片 低成本尝试不同拍法验证创意，确认方向后，再生成 1080p 正片 。 IT之家获悉，这次上线的是 Kling 4.5 的预览版本， 正式版仍在迭代优",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797261069.0,
+      "published": "2026-12-14T15:11:09+00:00",
+      "score": 9,
+      "reason": "快手发布的长时长AI视频生成模型属于生成式AI领域的重要竞品动态，对我方短视频、短剧相关的AI内容生成能力建设有较高参考价值。"
+    },
+    {
+      "title": "字节发布 3D 生成大模型 Seed3D 3.0，支持最高 4K 几何分辨率、8K 纹理分辨率",
+      "url": "https://www.ithome.com/1/041/766.htm",
+      "summary": "IT之家 12 月 14 日消息，字节今晚发布新一代 3D 生成大模型 Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细， 支持最高 4K 的几何分辨率和 8K 的纹理分辨率 ，同时 Seed3D 3.0 针对实际工作流大幅增强了生成可控性，新增多视图参考生成和部件级精修能力，更加契合真实生产需求。 据介绍，本次升级主要体现在三个方面： 几何生成更精细，结构还原更完整 ：Seed3D 3.0 最高支持 4K 级几何分辨率，并提供五档几何生成精度供选择，兼顾快速预览与精细制作需求。模型支持输入 1–6 张多视角参考图，通过补充侧面、背面等视角信息，能更完整、准确地还原物体结构。 纹理细节更清晰，材质表现更真实 ：Seed3D 3.0 进一步提升了贴图的清晰度和材质质感，提供 4K、8K 两档纹理分辨率，兼顾细节表现与生成成本。模型还支持根据多视角参考图生成纹理，准确呈现物体各个表面的配色、图案和文字。 部件拆分更精准，支持选定范围精修 ：Seed3D 3.0 优化了对复杂物体的语义拆分能力，能更准确地判断哪些部分应独立拆分，同时提升了对遮挡区域的补全质量。模型还支持对选定部件进行单独精修，以便用户在真实设计场景中反复调整局部。 Seed3D 3.0 提供 Low、Medium、High、XHigh、Ultra 五档几何精度，生成耗时从十秒级到数分钟不等。 Lo",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797250089.0,
+      "published": "2026-12-14T12:08:09+00:00",
+      "score": 9,
+      "reason": "该新闻为字节跳动发布新一代3D生成大模型的核心技术突破动态，属于生成式AI领域的自家重要业务进展，对相关产品布局有极高参考价值。"
+    },
+    {
+      "title": "字节发布3D生成大模型Seed3D3.0",
+      "url": "https://36kr.com/newsflashes/4112074762897157?f=rss",
+      "summary": "字节今晚发布新一代3D生成大模型Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细，支持最高4K的几何分辨率和8K的纹理分辨率，同时Seed3D 3.0针对实际工作流大幅增强了生成可控性，新增多视图参考生成和部件级精修能力，更加契合真实生产需求。",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797253125.0,
+      "published": "2026-12-14T12:58:45+00:00",
+      "score": 9,
+      "reason": "该新闻是字节跳动自身发布的3D生成大模型重大产品动态，属于核心业务相关的AI技术进展，对旗下多产品的内容生产能力升级有直接意义。"
+    },
+    {
+      "title": "ByteDance reportedly readies Seedance 2.6 with longer video generation",
+      "url": "https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/",
+      "summary": "ByteDance is preparing a new version of its Seedance video-generation model that is expected to launch as Seedance 2.6 rather than moving directly to 3.0, Blue Whale News reported Friday, citing people familiar with the matter. The update is intended to improve longer video generation and compete with Alibaba’s newly released HappyWan, which can generate [&#8230;]",
+      "source": "TechNode",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1797231749.0,
+      "published": "2026-12-14T07:02:29+00:00",
+      "score": 9,
+      "reason": "该新闻直接关联字节跳动自身的长视频生成大模型迭代动态，和短视频、短剧业务的内容生成能力升级高度相关，属于核心高价值情报。"
+    },
+    {
+      "title": "从《持械入宋》看 AI 影像这一年：AI 重构了生产，也在重构谁来生产",
+      "url": "http://www.geekpark.net/news/375370",
+      "summary": "作者｜汤一涛 编辑｜靖宇 一年前，AI 漫剧还被当作微短剧里的一个细分品类。眼下，AI 剧已经成了短剧行业绕不开的主角。 8 月上线的 AI 短剧《持械入宋》，全网播放量突破了 180 亿。做出它的，是 6 个分散在全国各地、从没见过面的非科班创作者。 这一年里，AI 影像生成赛道，改变发生在何处？ 在极客公园创新大会 2027，和即梦联合推出的 Al 创作专场，娱乐资本论创始人郑道森和两位即梦创作者进行了深谈：一位是 OST 传媒 AIGC 负责人李振杰，一位是《持械入宋》总制片、总编李朝华。 这两位即梦创作者代表了 Al 影像的两种做法。 OST 是一家传统 MCN 机构，今年 5 月起全员转向 AI 生产，自产内容 80% 以上由 AI 完成，靠的是标准化的 SOP 和对抖音的理解。《持械入宋》团队不发工资、不统计废片率，6 个人各自承担算力成本，每个主创都承担全链路的创作，追求的是一季比一季好。 但说到工具，两人的判断高度一致：模型会解决越来越多「术」层面的问题，人最终要守住的，是判断、取舍和情感。 以下为对谈实录，经极客公园整理： 李振杰（左）、李朝华（中）、郑道森（右）｜图片来源：极客公园 01 AI 漫剧这一年： 渗透率和加速度 郑道森：先请两位用一句话介绍一下自己在做的事，再给一个今年最有体感的数字，可以是播放量、人数、周期或者成本。 李振杰： 我们不算 AI 剧赛",
+      "source": "极客公园",
+      "tags": [
+        "cn",
+        "product"
+      ],
+      "published_ts": 1797261010.0,
+      "published": "2026-12-14T15:10:10+00:00",
+      "score": 9,
+      "reason": "内容聚焦AI短剧行业的发展现状与爆款案例，属于我们关注的短剧+AI内容生成相关领域，可为红果短剧的AI内容生产布局提供行业参考。"
+    },
+    {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at [&#8230;]",
+      "source": "The Verge AI",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "published_ts": 1797262024.0,
+      "published": "2026-12-14T15:27:04+00:00",
+      "score": 8,
+      "reason": "该内容涉及Meta使用海量图书训练AI大模型的版权相关动态，对番茄小说等网文业务的AI训练版权合规有重要参考意义。"
+    },
+    {
+      "title": "Unsealed court docs detail Meta's Project Vellum, an industrial-scale operation to buy physical books, cut off their spines, and scan the text to train its AI (Hassan Ali Kanu/Politico)",
+      "url": "https://www.techmeme.com/261214/p19#a261214p19",
+      "summary": "Hassan Ali Kanu / Politico : Unsealed court docs detail Meta's Project Vellum, an industrial-scale operation to buy physical books, cut off their spines, and scan the text to train its AI &nbsp; &mdash;&nbsp; When a judge ruled last summer that downloading droves of pirated books and feeding them into AI models was probably illegal &hellip;",
+      "source": "Techmeme",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797250501.0,
+      "published": "2026-12-14T12:15:01+00:00",
+      "score": 8,
+      "reason": "该新闻披露Meta大规模扫描实体书训练AI的项目细节，属于AI训练数据领域的重要行业动态，可为我方网文、内容类产品的AI训练数据合规与获取路径提供参考。"
+    },
+    {
+      "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
+      "summary": "Chinese artificial intelligence firm DeepSeek has upgraded its most advanced model using Nvidia Corp. and Huawei Technologies Co. chips, training its AI using American technology that the US is working to restrict.",
+      "source": "Bloomberg Technology",
+      "tags": [
+        "tech",
+        "business"
+      ],
+      "published_ts": 1797256149.0,
+      "published": "2026-12-14T13:49:09+00:00",
+      "score": 8,
+      "reason": "该新闻是国内头部AI企业DeepSeek发布大模型升级的技术突破动态，属于AI大模型领域的核心行业信息，对我们的内容生成、推荐等AI相关技术迭代有较高参考价值。"
+    },
+    {
+      "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+      "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below those of its Western competitors in some cases. The article DeepSeek&#039;s V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1797264439.0,
+      "published": "2026-12-14T16:07:19+00:00",
+      "score": 8,
+      "reason": "该新闻涉及AI大模型针对Agent场景的技术更新，属于我们重点关注的AI Agent相关技术突破方向，可为公司相关AI应用研发提供参考。"
+    },
+    {
+      "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+      "summary": "DeepSeek’s newest open-weight AI model was trained using advanced chips from both Huawei Technologies and Nvidia, the Chinese artificial intelligence champion revealed on Monday. The announcement – which came just hours before the start of a highly anticipated G20 summit in Miami, Florida, where Chinese President Xi Jinping and US President Donald Trump will meet for the fourth time this year – marks another step forward for DeepSeek’s collaboration with China’s leading chipmaker, as Chinese...",
+      "source": "SCMP Tech",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1797261644.0,
+      "published": "2026-12-14T15:20:44+00:00",
+      "score": 8,
+      "reason": "该新闻涉及国产AI大模型的技术突破，属于核心战略相关的AI大模型领域，可为我方内容类产品的大模型选型、技术迭代提供行业参考。"
+    },
+    {
+      "title": "DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力",
+      "url": "https://www.ithome.com/1/041/764.htm",
+      "summary": "IT之家 12 月 14 日消息，DeepSeek 今晚公布了 DeepSeek-V4.1-Flash-1214 更新。 据介绍，DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、App 与 API 模型已同步变更为新模型， API 调用方式与价格保持不变 。 DeepSeek Flash API 价格 百万 tokens 输入 （缓存命中） 空闲时段 0.02 元 高峰时段 0.04 元 百万 tokens 输入 （缓存未命中） 空闲时段 1 元 高峰时段 2 元 百万 tokens 输出 空闲时段 4 元 高峰时段 8 元 新版本针对前代模型遗留的若干痛点问题进行了系统性优化。相比 DeepSeek-V4.1-Flash-1017， 新模型在各基准测试中取得了显著提升 。 相比 1017 版本，V4.1-Flash-1214 在总输出长度相近的情况下，借助并行工具调用，显著压缩了模型等待工具返回结果的次数与时间，将端到端任务耗时极大缩短。 V4.1-Flash-1214 在 Agent 能力全面提升的基础上，着重强化了模型自主使用电脑执行长程复杂任务的 CUA（Computer Use Agent）能力。通过一定的 Agent 框架，用户只需提供对应权限和明确指令，模",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797248962.0,
+      "published": "2026-12-14T11:49:22+00:00",
+      "score": 8,
+      "reason": "该新闻为DeepSeek发布大模型新版本、强化Agent能力的重要技术迭代动态，属于AI大模型与Agent领域的核心行业进展，具备较高参考价值。"
+    },
+    {
+      "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
+      "url": "https://www.qbitai.com/2026/12/517024.html",
+      "summary": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。",
+      "source": "量子位",
+      "tags": [
+        "cn",
+        "ai"
+      ],
+      "published_ts": 1797222992.0,
+      "published": "2026-12-14T04:36:32+00:00",
+      "score": 8,
+      "reason": "该新闻涉及短剧创作相关的AI工具产品上线，直接关联我方红果短剧的创作者工具体系建设，具备较高参考价值。"
+    },
+    {
+      "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+      "url": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "· OpenAI 公开 12 篇数学手稿，提交 abc 猜想等难题的证明 · 国家发改委将应对 AI 对就业的影响列入 2027 年工作部署 · 11 月国内手机出货量同比下滑三成 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "tags": [
+        "cn",
+        "product"
+      ],
+      "published_ts": 1797206483.0,
+      "published": "2026-12-14T00:01:23+00:00",
+      "score": 8,
+      "reason": "该内容包含国家发改委将应对AI对就业影响列入工作部署、AI视频模型平台推出、OpenAI公开数学手稿等政策和行业重要动态，参考价值较高。"
+    },
+    {
+      "title": "视频模型频频上新，形成了三组博弈关系",
+      "url": "https://www.tmtpost.com/8239688.html",
+      "summary": "通用视频模型之间，从比拼生成画面的质量，到比拼创作参与度。",
+      "source": "钛媒体",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797239410.0,
+      "published": "2026-12-14T09:10:10+00:00",
+      "score": 8,
+      "reason": "该内容聚焦视频生成AI模型的行业发展博弈态势，属于生成式AI、短视频内容生产相关的核心领域，可为我方短视频、短剧内容生产的技术布局提供重要参考。"
+    },
+    {
+      "title": "抖音餐饮门店评分规则升级，好店不只靠好评",
+      "url": "https://36kr.com/p/4111778880292612?f=rss",
+      "summary": "在本地生活的消费链路里，评分大概是人们做决定前看得最多的那个数字。 贵阳花溪有一家叫湘德源的包子铺，开了二十多年。每天凌晨两点，店里的人就去屠宰场拉回当天的鲜肉，回到店里现绞成馅。早饭和午饭的点，门口总排着队，据老板估计，七成以上是吃了多年的老客。对附近的居民来说，它就是楼下最靠得住的那家早餐铺。 但这些，一个第一次路过的人很难知道。他在手机上搜到湘德源，看到的主要是线上评价：三百来条，分数中规中矩，并不起眼。但无法否认的是，以线上评价为主要维度的评分体系里，门口的长队和一趟趟回来的熟客，很难完整地体现。 今年，抖音生活服务对餐饮门店评分做了一次升级。在线上评价之外，进一步纳入真实到店、复访等消费信号，结合门店的经营属性优化同类型比较，并给出更清晰的选店指引。它想缩小手机上的分数和线下体验之间的距离，让消费者找餐厅时少踩一些雷，也让一家店在街坊之间口口相传的真实口碑，有机会被更多人看见。 高分之外，食客还在找什么 好不好吃，只有吃过才知道。也正因为如此，越是没听说过的小店，人们越要借别人的经验来判断，评分就是最省事的那份经验。 打开手机找一家吃饭的地方，商圈里排在前面的店几乎都在4.5分以上。分数能帮人避开明显的“雷”，却很难帮人在一堆高分店里挑出真正合口味的那家。冲着高分去了网红店，排了一个小时队，吃完只觉得平平。这样的经历很多人都有。分数与实际体验之间的落差，也会让人对下一次选",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797235124.0,
+      "published": "2026-12-14T07:58:44+00:00",
+      "score": 8,
+      "reason": "该新闻是抖音本地生活信息流相关的产品规则升级动态，属于短视频/信息流领域的重要产品调整，对今日头条等产品的本地生活服务优化有参考价值。"
+    },
+    {
+      "title": "Kling 4.5 Preview正式上线：支持45秒视频直出，新增样片模式",
+      "url": "https://36kr.com/newsflashes/4112197033756162?f=rss",
+      "summary": "36氪获悉，12月14日，可灵AI正式发布全新视频生成模型 Kling 4.5 Preview。模型支持单次最长45秒视频直出，从复杂提示词的理解与执行，到高速运动、大幅动作场景，再到细微的角色表演全面升级；同时新增“样片模式”，用户可先用480p验证创意，再生成1080p正片。此外，模型可生成多语种对白，支持语种扩展至法语、泰语等数十种并新增国内外多种方言口音。据悉，该模型目前已对会员优先开放体验，Kling 4.5正式版也将于后续正式推出。",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797260588.0,
+      "published": "2026-12-14T15:03:08+00:00",
+      "score": 8,
+      "reason": "可灵AI发布的新一代长视频生成大模型属于生成式AI领域的重要技术突破，可为字节系短视频、短剧内容生产工具迭代提供行业参照。"
+    },
+    {
+      "title": "“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工",
+      "url": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797244059.0,
+      "published": "2026-12-14T10:27:39+00:00",
+      "score": 8,
+      "reason": "该内容聚焦AI Agent领域的人机分工前沿思考，属于战略关注的AI Agent方向，可为今日头条等产品的AI相关功能迭代提供参考。"
+    },
+    {
+      "title": "ByteDance to disable app-control features on Doubao AI phones",
+      "url": "https://technode.com/2026/12/14/bytedance-to-disable-app-control-features-on-doubao-ai-phones/",
+      "summary": "ByteDance’s Doubao team will shut down system-level AI agent services on the Nubia M153 and NaviX Ultra at 10 p.m. Beijing time on Monday, citing a functional adjustment. The change removes capabilities that let the assistant read phone interfaces, tap buttons and swipe through apps to complete tasks on users’ behalf. The Doubao app and [&#8230;]",
+      "source": "TechNode",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1797231580.0,
+      "published": "2026-12-14T06:59:40+00:00",
+      "score": 8,
+      "reason": "该新闻涉及字节跳动自身豆包AI的系统级AI Agent功能调整动态，属于AI应用产品的重要业务变动，具备高参考价值。"
+    },
+    {
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+      "source": "Wired AI",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "published_ts": 1797249600.0,
+      "published": "2026-12-14T12:00:00+00:00",
+      "score": 7,
+      "reason": "该新闻涉及生成式AI制作的短视频内容乱象，属于AI内容生成相关领域，可为我方内容平台的AI生成内容合规治理提供参考。"
+    },
+    {
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+      "source": "Wired AI",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "published_ts": 1797247800.0,
+      "published": "2026-12-14T11:30:00+00:00",
+      "score": 7,
+      "reason": "该新闻涉及AI Agent的交互特性相关研究，属于战略覆盖的AI Agent领域，可为我方AI类产品的交互优化提供参考。"
+    },
+    {
+      "title": "Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times)",
+      "url": "https://www.techmeme.com/261214/p27#a261214p27",
+      "summary": "Cory Weinberg / New York Times : Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic &nbsp; &mdash;&nbsp; Known as &ldquo;neoclouds,&rdquo; young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+      "source": "Techmeme",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797261002.0,
+      "published": "2026-12-14T15:10:02+00:00",
+      "score": 7,
+      "reason": "该内容涉及AI大模型厂商Anthropic的算力基础设施建设相关动态，属于AI大模型产业链重要行业动态，具备参考价值。"
+    },
+    {
+      "title": "DeepSeek says it trained V4.1-Flash-1214 using unnamed Nvidia chips and Huawei Ascend 950DT GPUs, as the US works to limit China's access to its top AI chips (Saritha Rai/Bloomberg)",
+      "url": "https://www.techmeme.com/261214/p23#a261214p23",
+      "summary": "Saritha Rai / Bloomberg : DeepSeek says it trained V4.1-Flash-1214 using unnamed Nvidia chips and Huawei Ascend 950DT GPUs, as the US works to limit China's access to its top AI chips &nbsp; &mdash;&nbsp; Chinese artificial intelligence firm DeepSeek has upgraded its most advanced model using Nvidia Corp. and Huawei Technologies Co. chips &hellip;",
+      "source": "Techmeme",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797257408.0,
+      "published": "2026-12-14T14:10:08+00:00",
+      "score": 7,
+      "reason": "该新闻涉及国内AI大模型厂商DeepSeek使用国产+海外芯片训练大模型的动态，属于AI大模型领域重要技术进展，可为我方大模型训练的算力选型提供参考。"
+    },
+    {
+      "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)",
+      "url": "https://www.techmeme.com/261214/p22#a261214p22",
+      "summary": "Interconnects AI : DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models &nbsp; &mdash;&nbsp; DeepSeek-V4.1-Flash-1214 dropped today (X thread), with the usual open licensed (MIT) 550B parameter MoE architecture &hellip;",
+      "source": "Techmeme",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797256607.0,
+      "published": "2026-12-14T13:56:47+00:00",
+      "score": 7,
+      "reason": "该新闻涉及DeepSeek发布全新开源大模型，属于AI大模型领域重要产品动态，可为我方内容生成、推荐相关的大模型选型提供参考。"
+    },
+    {
+      "title": "Frustrated by federal inaction, US state lawmakers passed 181 AI laws across 40 states in 2026, defying Trump's threats and overcoming heavy Big Tech lobbying (Financial Times)",
+      "url": "https://www.techmeme.com/261214/p18#a261214p18",
+      "summary": "Financial Times : Frustrated by federal inaction, US state lawmakers passed 181 AI laws across 40 states in 2026, defying Trump's threats and overcoming heavy Big Tech lobbying &nbsp; &mdash;&nbsp; For much of the year, Doug Fiefia helps out at his family's construction business and works at a data analytics firm near his home in Herriman, Utah.",
+      "source": "Techmeme",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797249649.0,
+      "published": "2026-12-14T12:00:49+00:00",
+      "score": 7,
+      "reason": "该新闻为美国多州出台大量AI监管政策的动态，属于AI领域重要监管政策信息，可为我方相关AI业务出海的合规布局提供参考。"
+    },
+    {
+      "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+      "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+      "summary": "Article URL: https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md Comments URL: https://news.ycombinator.com/item?id=50890109 Points: 6 # Comments: 0",
+      "source": "Hacker News (front)",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797256967.0,
+      "published": "2026-12-14T14:02:47+00:00",
+      "score": 7,
+      "reason": "该技术实现了大模型百万级上下文的快速冷恢复，属于AI大模型领域的技术突破，可用于优化今日头条、番茄等内容产品的大模型相关服务性能。"
+    },
+    {
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "summary": "Article URL: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214 Comments URL: https://news.ycombinator.com/item?id=50890044 Points: 19 # Comments: 5",
+      "source": "Hacker News (front)",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797256758.0,
+      "published": "2026-12-14T13:59:18+00:00",
+      "score": 7,
+      "reason": "该新闻涉及DeepSeek最新大模型版本的实际使用反馈，属于AI大模型领域的重要动态，可为公司相关大模型选型、内容生成场景落地提供参考。"
+    },
+    {
+      "title": "Anthropic Scores Wave of Buy Ratings as Research Curbs End",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end",
+      "summary": "Bullish recommendations on Anthropic PBC are piling up as new reports from banks that underwrote its record initial public offering tout the artificial-intelligence company’s market dominance and strong growth prospects.",
+      "source": "Bloomberg Technology",
+      "tags": [
+        "tech",
+        "business"
+      ],
+      "published_ts": 1797231131.0,
+      "published": "2026-12-14T06:52:11+00:00",
+      "score": 7,
+      "reason": "该新闻是头部AI大模型厂商Anthropic的行业评级动态，属于AI大模型领域的重要行业信息，可为我们的AI相关技术合作、选型提供参考。"
+    },
+    {
+      "title": "Nvidia, AI Chip Controls Hang Over Trump-Xi G20 Meeting",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/nvidia-ai-chip-controls-hang-over-trump-xi-g20-meeting-video",
+      "summary": "US President Donald Trump will host Chinese President Xi Jinping for a dinner at the end of the G20 summit on Tuesday, as the White House brushes off the threat of Chinese retaliation against tougher American chip export controls. Annmarie Hordern reports on Bloomberg Television. (Source: Bloomberg)",
+      "source": "Bloomberg Technology",
+      "tags": [
+        "tech",
+        "business"
+      ],
+      "published_ts": 1797250134.0,
+      "published": "2026-12-14T12:08:54+00:00",
+      "score": 7,
+      "reason": "该新闻涉及美国对华AI芯片出口管制的政策动向，属于AI大模型领域的重要监管相关动态，对我们国内AI相关业务的供应链布局有参考意义。"
+    },
+    {
+      "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+      "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+      "summary": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta&#039;s secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1797258340.0,
+      "published": "2026-12-14T14:25:40+00:00",
+      "score": 7,
+      "reason": "该新闻涉及Meta利用AI进行大规模书籍内容处理的项目，属于AI内容生产相关的行业动态，对我们的网文、内容库建设相关业务有参考价值。"
+    },
+    {
+      "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+      "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+      "summary": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai&#039;s AI industry grew too fast for the party to keep up appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1797243927.0,
+      "published": "2026-12-14T10:25:27+00:00",
+      "score": 7,
+      "reason": "该新闻涉及国内AI行业的监管政策导向相关动向，属于我们需要关注的AI领域监管环境信息，对公司国内AI相关业务合规布局有参考意义。"
+    },
+    {
+      "title": "Doubao Phone Assistant to Take System-Level Agent Service Offline on Two Nubia Models",
+      "url": "https://pandaily.com/doubao-phone-assistant-system-level-agent-service-offline-nubia",
+      "summary": "Doubao Phone Assistant said it will take its system-level agent service, including its GUI agent, offline at 22:00 on December 14 on the Nubia M153 and NaviX Ultra.",
+      "source": "Pandaily",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1797232750.0,
+      "published": "2026-12-14T07:19:10+00:00",
+      "score": 7,
+      "reason": "该新闻涉及字节系豆包的系统级AI Agent服务动态，属于战略覆盖的AI Agent领域，对相关AI产品迭代有参考意义。"
+    },
+    {
+      "title": "MiniMax Adds Self-Hosted DeepSeek-V4.1-Flash to M Plan Subscription for All Tiers",
+      "url": "https://pandaily.com/minimax-m-plan-deepseek-v4-1-flash-self-hosted",
+      "summary": "MiniMax added a self-hosted DeepSeek-V4.1-Flash to all M Plan tiers, pairing M4 as coordinator with DeepSeek Flash as worker on tasks that can be split up.",
+      "source": "Pandaily",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1797214334.0,
+      "published": "2026-12-14T02:12:14+00:00",
+      "score": 7,
+      "reason": "该新闻为头部大模型厂商MiniMax的订阅服务更新动态，属于AI大模型应用领域，对同类产品运营有参考意义。"
+    },
+    {
+      "title": "Millrace: Efficient Pipelined Training for Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.17468",
+      "summary": "arXiv:2612.17468v1 Announce Type: new Abstract: Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in parallel. Modern drafts learn from the larger model's intermediate features, making their training cost depend on how these features are prepared and delivered. Storing all features for 250B tokens requires 7.68 PB with a 92B model, yet preparing them during training can leave trainers waiting for complete inputs. We present Millrace, a streaming system based on the observation that record selections a",
+      "source": "arXiv cs.CL",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 7,
+      "reason": "该论文提出投机解码的高效流水线训练方案，属于大模型推理加速核心技术，可大幅提升内容生成类产品的响应速度，参考价值较高。"
+    },
+    {
+      "title": "FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference",
+      "url": "https://arxiv.org/abs/2612.17470",
+      "summary": "arXiv:2612.17470v1 Announce Type: new Abstract: The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same number of tokens for every input, although how much an input needs varies widely. We ask whether this budget can be set per input without training, and propose FitKV, which reads how strongly the final prompt queries agree on where to attend and sets a budget between a user given minimum and the full prompt. On ten long context datasets, from NarrativeQA and HotpotQA to TREC and PassageRetrieval, FitK",
+      "source": "arXiv cs.CL",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 7,
+      "reason": "该研究提出大模型长上下文推理的KV缓存优化方案，属于AI大模型相关技术突破，可用于提升头条、番茄等内容产品的大模型相关服务运行效率。"
+    },
+    {
+      "title": "Selective Tool-Context Calibration for MCP Agents",
+      "url": "https://arxiv.org/abs/2612.17474",
+      "summary": "arXiv:2612.17474v1 Announce Type: new Abstract: Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study selective tool-context calibration for frozen small LLMs: a training-free, accuracy-only calibration gate replaces an axis's fixed default only when the calibrated choice's advantage is statistically supported out-of-fold (query-level lower confidence bound, nested leave-one-case-out). On extended MCPToolBench++ (685 to",
+      "source": "arXiv cs.CL",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 7,
+      "reason": "该研究提出面向MCP智能体的选择性工具上下文校准方案，属于AI Agent相关技术突破，可用于优化我们的AI智能体类产品性能。"
+    },
+    {
+      "title": "Muse is failing to hold user attention",
+      "url": "https://www.socialmediatoday.com/news/muse-is-failing-to-hold-user-attention/877174/",
+      "summary": "Usage of Meta&rsquo;s artificial intelligence agent drops off for most people three weeks after downloading the app, according to new data from Sensor Tower.",
+      "source": "Social Media Today",
+      "tags": [
+        "social",
+        "platform"
+      ],
+      "published_ts": 1797204207.0,
+      "published": "2026-12-13T23:23:27+00:00",
+      "score": 7,
+      "reason": "Meta旗下AI Agent产品Muse用户留存表现不佳，属于AI Agent领域的重要行业动态，可为我们开发同类AI应用提供避坑参考。"
+    },
+    {
+      "title": "When Should Agents Build Reusable Tools?",
+      "url": "https://arxiv.org/abs/2612.17463",
+      "summary": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the current task or reuse an existing one, under uncertain task recurrence and stochastic tool quality. We formulate this as cost-sensitive capability acquisition and develop Demand-Sensitive Acquisition (DSA), a controller that combines recurrence estimates with uncertainty in current success, durable ",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 7,
+      "reason": "该研究探索AI Agent构建可复用工具的决策机制，属于我们重点关注的AI Agent领域，可赋能内容生成、网文/短剧创作相关Agent的能力迭代。"
+    },
+    {
+      "title": "Can China and the US make progress on AI guard rails at the G20 in Miami?",
+      "url": "https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami",
+      "summary": "G20 leaders are gathering in Miami for a summit that will test how well the world’s major powers can manage their differences over trade and technology. In the last of a four-part series, Vincent Chow examines whether AI regulation will feature on the agenda in the wake of global cyberattacks. Industry alarm bells surrounding the risks of artificial intelligence have reached a fever pitch in recent weeks amid a wave of AI-enabled cyberattacks and concerns that AI could break encryption standards...",
+      "source": "SCMP Tech",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1797231605.0,
+      "published": "2026-12-14T07:00:05+00:00",
+      "score": 7,
+      "reason": "该新闻涉及全球AI监管政策动向，属于战略相关的AI领域监管范畴，可为我方AI相关业务的合规布局提供参考。"
+    },
+    {
+      "title": "程序员问答平台 Stack Overflow CEO 否认自家平台正在消亡，称已为 AI 打造专属编程社区",
+      "url": "https://www.ithome.com/1/041/811.htm",
+      "summary": "IT之家 12 月 14 日消息，程序员问答平台 Stack Overflow CEO Prashanth Chandrasekar 今日接受 The Verge 采访， 他认为有关 Stack Overflow 正在走向消亡的观点被严重夸大 。 这名 CEO 表示，Stack Overflow 正在从传统编程问答网站，转型为面向开发者、企业和 AI 系统的知识基础设施。 同时，Stack Overflow 已面向 AI 智能体打造 Stack Overflow for Agents 平台，上线仅数周便吸引约 2 万个智能体参与。 在该平台上，基于 OpenAI、Anthropic 等公司模型构建的智能体可以相互交流、分享解决问题的经验并验证答案，从而减少重复劳动及 Token 消耗。IT之家注意到，这个平台仅由两名工程师和一名设计师借助 OpenAI Codex 开发完成。 此外 Chandrasekar 还认为，未来坚持手写代码的程序员将成为极少数，这就像明明有计算器，却仍坚持手算复杂的数学题。",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797263022.0,
+      "published": "2026-12-14T15:43:42+00:00",
+      "score": 7,
+      "reason": "该新闻涉及面向AI Agent的专属平台产品动态，属于战略相关的AI应用/Agent领域，可为我方内容场景下的AI Agent布局提供行业参考。"
+    },
+    {
+      "title": "欧盟放行法国未成年人社交媒体禁令，15 岁以下用户将受限",
+      "url": "https://www.ithome.com/1/041/802.htm",
+      "summary": "IT之家 12 月 14 日消息，据法新社报道，欧盟委员会 12 月 14 日宣布放行法国禁止 15 岁以下未成年人使用社交媒体的立法计划，欧委会数字事务发言人表示， 法国法律无需推迟 。 据报道，今年 10 月，欧委会决定冻结至少一年各成员国禁止未成年人使用社交媒体的国家法案，以避免与正在讨论中的欧盟规则重复。法国因已于 9 月 14 日先行向布鲁塞尔提交修订版法案，不在这一冻结措施范围内，欧委会未反对其实施。 欧委会数字事务发言人托马斯・雷尼耶（Thomas Regnier）在布鲁塞尔对记者表示，“今天我们正式记录法国当局 9 月 14 日提交、回应我们 7 月关切的修订草案”，“这意味着法国法律今天无需推迟”。 据IT之家 8 月 14 日报道，法国宪法委员会此前否决了禁止 15 岁以下未成年人使用社交媒体的原法案，认为其未区分平台风险、未考虑未成年人年龄与个体差异。 法国政府随后修订文本并重新提交，更精准锁定目标平台， 同时允许 13 至 15 岁青少年经家长许可后使用相关服务 。 欧委会已于 9 月提出 Kids Act 立法提案，禁止 13 岁以下儿童使用社交媒体，15 岁前仅可使用功能受限的“迷你账号”，旨在全欧统一未成年人社媒准入限制。雷尼耶强调“任何欧洲问题都需要欧洲方案”，并赞赏法国等成员国快速推进 Kids Act 通过的意愿。",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797259233.0,
+      "published": "2026-12-14T14:40:33+00:00",
+      "score": 7,
+      "reason": "该政策属于社交媒体领域的重要海外监管动态，对我方相关产品的海外业务布局和合规运营有参考意义。"
+    },
+    {
+      "title": "曝 OpenAI 计划在美国得州新建数据中心，地已经租到",
+      "url": "https://www.ithome.com/1/041/779.htm",
+      "summary": "IT之家 12 月 14 日消息，据外媒 Semafor 今天报道，OpenAI 正计划在美国得克萨斯州新建数据中心项目，所用土地租自一个靠水力压裂业务发家的亿万富豪家族，该家族与保守派政治势力关系密切。 据报道，该计划名为“Project Primrose”，位于得克萨斯州伊斯特兰县，距离达拉斯向西约两小时车程，占地 3500 英亩，计划建设至少两座新数据中心， 每座投资额至少为 40 亿美元 （IT之家注：现汇率约合 267.52 亿元人民币） 。 当地官员将投票决定，是否让这些数据中心免收 10 年财产税。作为交换，开发商每年将向政府支付 600 万美元 （现汇率约合 4,012.8 万元人民币） 费用（每座数据中心）。根据协议草案，该计划有望于明年夏季前开工。 OpenAI 发言人证实， 这片土地目前是一座牧场 ，归威尔克斯（Wilks）家族旗下企业的一家子公司所有。 丹 · 威尔克斯（Dan Wilks）和法里斯 · 威尔克斯（Farris Wilks）兄弟靠水力压裂业务发家，该家族近期已在探索向数据中心提供电力、土地等新业务。",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797256097.0,
+      "published": "2026-12-14T13:48:17+00:00",
+      "score": 7,
+      "reason": "OpenAI作为全球头部大模型厂商的核心算力基础设施扩张动态，属于AI大模型领域重要行业动态，可为相关技术布局参考。"
+    },
+    {
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "url": "https://www.qbitai.com/2026/12/517224.html",
+      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "source": "量子位",
+      "tags": [
+        "cn",
+        "ai"
+      ],
+      "published_ts": 1797233900.0,
+      "published": "2026-12-14T07:38:20+00:00",
+      "score": 7,
+      "reason": "该新闻涉及B站举办的AI创造赛事，属于AI内容创作相关的行业动态，可为我方内容生态的AI创作者运营提供参考。"
+    },
+    {
+      "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+      "url": "https://www.qbitai.com/2026/12/517110.html",
+      "summary": "告别Session牢笼",
+      "source": "量子位",
+      "tags": [
+        "cn",
+        "ai"
+      ],
+      "published_ts": 1797230407.0,
+      "published": "2026-12-14T06:40:07+00:00",
+      "score": 7,
+      "reason": "该新闻涉及AI Agent团队相关产品上线，属于我方重点关注的AI Agent领域动态，具备参考价值。"
+    },
+    {
+      "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+      "url": "https://sspai.com/post/120643",
+      "summary": "民航局将充电宝 3C 要求扩大到境内始发国际航班 OpenAI 发布 GPT-6.3 Astra TGA 2026 奖项公布 澳大利亚青少年社交媒体禁令实施半年效果不佳 闲鱼禁售境外大模型账号及境内外 API、Token 中转服务 苹果计划在 2027 年全面更新产品线 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "source": "少数派",
+      "tags": [
+        "cn",
+        "product"
+      ],
+      "published_ts": 1797204704.0,
+      "published": "2026-12-13T23:31:44+00:00",
+      "score": 7,
+      "reason": "该摘要包含OpenAI发布新大模型、闲鱼禁售境外大模型相关服务、澳大利亚社交媒体禁令等和AI大模型、内容社区监管相关的重要信息，具备参考价值。"
+    },
+    {
+      "title": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
+      "url": "https://www.ifanr.com/1701221?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "百万输入 Token 只要 1 元 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "tags": [
+        "cn",
+        "product"
+      ],
+      "published_ts": 1797257509.0,
+      "published": "2026-12-14T14:11:49+00:00",
+      "score": 7,
+      "reason": "该内容涉及AI生成动画短片的生成式AI应用进展，可为番茄、红果的AI内容生产能力优化提供参考。"
+    },
+    {
+      "title": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
+      "url": "https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "别再问哪个 AI 视频模型最强了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "tags": [
+        "cn",
+        "product"
+      ],
+      "published_ts": 1797248590.0,
+      "published": "2026-12-14T11:43:10+00:00",
+      "score": 7,
+      "reason": "该内容聚焦AI视频模型的评测平台，可为红果短剧的AI视频生产工具选型提供参考依据。"
+    },
+    {
+      "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+      "url": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "让真正的创作者给 AI 视频打分！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "tags": [
+        "cn",
+        "product"
+      ],
+      "published_ts": 1797235514.0,
+      "published": "2026-12-14T08:05:14+00:00",
+      "score": 7,
+      "reason": "该内容是针对8大AI视频模型的创作者盲测结果，可为红果短剧的AI视频生产工具选型提供重要参考。"
+    },
+    {
+      "title": "侯晓楠再变阵，阅文不养“闲干部”",
+      "url": "https://www.tmtpost.com/8239532.html",
+      "summary": "股价跌去三分之一，多赚3.4亿只留1500万之后",
+      "source": "钛媒体",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797241207.0,
+      "published": "2026-12-14T09:40:07+00:00",
+      "score": 7,
+      "reason": "该内容涉及网络文学头部平台阅文的核心人事与组织调整动态，属于网文领域的重要行业公司动向，可为番茄小说的行业竞争策略提供参考。"
+    },
+    {
+      "title": "科氪 | 全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "url": "https://36kr.com/p/4112025691948801?f=rss",
+      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。全新「萤火光引擎 2.0」将全彩光机体积压缩至 0.15 cm³，成为全球最小量产全彩 MicroLED 光引擎；配套的「蓝湖光波导 DUV」则将半导体制造中的深紫外光刻与干法刻蚀工艺引入光波导制造，在显示效果与镜片通透性方面实现进一步突破。第四代彩色光学系统由此在核心器件微型化、光学工艺创新与精密制造等环节实现系统性升级。首发搭载第四代彩色光学系统的雷鸟 iO+ 同步亮相。 与此同时，雷鸟创新围绕 iO 系列推出一系列重磅软件更新，涵盖专用 AI 大模型、导航、AI 办公及开放应用生态等多个方面，进一步拓展智能眼镜的 AI 理解、主动服务与应用连接能力。 官方图片 对于全彩显示的智能眼镜而言，技术难点不仅在于呈现多种颜色，更在于如何将多块微显示器件与光学元件精密集成，在有限的空间内实现稳定成像，同时兼顾显示性能、光学效率与镜片通透性。 官方图片 雷鸟创新第四代彩色光学系统正是围绕这些核心问题进行系统性突破。其中，全新萤火光引擎 2.0 采用 3 片全新定制的 MicroLED 微显示屏，并对合色棱镜与成像光路进行重新设计。通过自研超小型 X-Cube 棱镜、特殊贴合工艺，以及独家专利 L 型转折光路设计，萤火光引擎 2.0 进一步提升光学系统的空间利用率，最终将",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797250140.0,
+      "published": "2026-12-14T12:09:00+00:00",
+      "score": 7,
+      "reason": "雷鸟创新发布的新品搭载专用AI大模型，属于AI应用相关硬件产品动态，可为字节系AR内容生态布局提供行业参考。"
+    },
+    {
+      "title": "36氪首发丨清华团队做实时理解生理与情绪的基座模型，获蚂蚁和英诺领投超亿元融资",
+      "url": "https://36kr.com/p/4111461511071235?f=rss",
+      "summary": "作者&nbsp;|&nbsp;乔钰杰 编辑&nbsp;|&nbsp;袁斯来 本文约5200字，建议阅读13分钟&nbsp; 硬氪获悉，北京微面科技有限公司（以下简称“微面科技”）近日完成超亿元天使轮融资，由蚂蚁集团、英诺天使基金领投，老股东顺为资本超额跟投，领汇创投、盛宇投资、首形科技参与投资。 微面科技聚焦人类感知与理解基座模型的研发，让AI不仅能理解人说了什么，还能通过面部视频、身体动作等非接触式信号，实时感知人的生理状态、情绪乃至意图，实现主动式交互。 简单来说，微面科技做的是“扫脸读心术”：用户面对手机或电脑上的普通摄像头，最快3至5秒即可得到首次心率结果，随后持续输出呼吸率、心率变异性等生理指标，并可进一步判断情绪和注意力状态，全程无需佩戴任何设备。 FacePhys“扫脸测心率”产品效果展示 具体而言，微面科技的技术路线始于rPPG（远程光电容积描记）技术。rPPG是一种通过摄像头捕捉人体面部皮肤颜色的细微变化，进而反推出心率、呼吸等生理指标的非接触式检测技术。此前，光照变化、头部运动等噪声，一直是 rPPG 生理感知技术商业化落地的关键难题。 为此，微面科技构建了万人级临床标注数据集，包含数千万测量采样点，覆盖不同肤色及复杂场景。 在此基础上，公司将“状态空间模型”引入生理信号建模，将人体生理变化视为一个连续的动态过程，而不是对离散视频帧进行简单识别。 唐健凯介绍，以",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797215790.0,
+      "published": "2026-12-14T02:36:30+00:00",
+      "score": 7,
+      "reason": "该新闻是面向生理情绪感知的AI基座模型的融资动态，属于AI大模型相关领域，可为字节系内容推荐、交互体验优化提供技术方向参考。"
+    },
+    {
+      "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+      "url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797265913.0,
+      "published": "2026-12-14T16:31:53+00:00",
+      "score": 7,
+      "reason": "该内容聚焦多模态大模型实时视频理解技术，可直接支撑短视频、短剧内容的智能分析与处理能力迭代，对相关业务有较高参考价值。"
+    },
+    {
+      "title": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
+      "url": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797260400.0,
+      "published": "2026-12-14T15:00:00+00:00",
+      "score": 7,
+      "reason": "该内容涉及AI智能体的策略生成与验证相关技术，对旗下内容类AI Agent的能力建设有较高参考价值。"
+    },
+    {
+      "title": "构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 的工程实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797249600.0,
+      "published": "2026-12-14T12:00:00+00:00",
+      "score": 7,
+      "reason": "该内容介绍个人专属AI Agent的构建工程实践，可为旗下面向用户的个性化内容推荐、服务类Agent开发提供直接参考。"
+    },
+    {
+      "title": "企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京",
+      "url": "https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797242400.0,
+      "published": "2026-12-14T10:00:00+00:00",
+      "score": 7,
+      "reason": "该内容涉及多Agent协作的生产化实践，属于战略关注的AI Agent方向，对探索内容场景下的多AI协作落地有参考价值。"
+    },
+    {
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+      "source": "Interconnects (Nathan Lambert)",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797255963.0,
+      "published": "2026-12-14T13:46:03+00:00",
+      "score": 7,
+      "reason": "该内容涉及多款国产开源大模型发布及开源模型监管动态，属于战略关注的AI大模型及监管方向，对自研或接入大模型的合规布局有参考价值。"
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra ",
+      "source": "Simon Willison",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "published_ts": 1797200211.0,
+      "published": "2026-12-13T22:16:51+00:00",
+      "score": 7,
+      "reason": "该新闻披露OpenAI新模型在视频创作、3D建模领域的能力突破，属于生成式AI内容生成方向的重要技术进展，对短视频、短剧相关的内容生成技术迭代有参考意义。"
+    },
+    {
+      "title": "SenseTime releases Realita avatar model with live motion control",
+      "url": "https://technode.com/2026/12/14/sensetime-releases-realita-avatar-model-with-live-motion-control/",
+      "summary": "SenseTime has released SenseNova Realita, a digital-human model that generates synchronized video and audio from a reference image while accepting new motion instructions during generation. Built on MiniMax H3, it produces a continuous stream in small segments, allowing an avatar’s actions to change without restarting the video. A global prompt maintains the character and scene, [&#8230;]",
+      "source": "TechNode",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1797231800.0,
+      "published": "2026-12-14T07:03:20+00:00",
+      "score": 7,
+      "reason": "商汤发布的实时驱动数字人生成模型属于AI音视频生成类技术突破，可用于短剧、短视频的数字人内容生产场景，具备较高参考价值。"
+    },
+    {
+      "title": "GPT-6.3 冲击波，又让这几个行业开始震颤了",
+      "url": "http://www.geekpark.net/news/375371",
+      "summary": "作者｜桦林舞王 编辑｜靖宇 只花 1.75 美元，等上 10 分 13 秒，你就能得到一只解剖结构完整、表面肌理细腻的 3D 霸王龙。 这是 12 月 11 日，OpenAI 发布旗舰模型 GPT-6.3 Astra 后，开发者社区里最出圈的一组实测。 同样的提示词、同样在 xhigh 档位下，竞争对手 Claude Fable 5.2 足足跑了 1 小时 45 分钟，消耗 1469 万 token，账单高达 19.70 美元。GPT-6.3 Astra 只用了 147 万 token，把时间和金钱成本同时砍掉了九成。 同题生成 3D 霸王龙，GPT-6.3 Astra 耗时 10 分 13 秒、花费 1.75 美元，成本不到 Claude Fable 5.2 的十分之一｜图片来源：网络社区实测 GPT-6.3 Astra 在 3D 方面超强的能力，再次让人担心，模型吞噬世界的步伐并没有停止。现在越来越可以看到， 通用大模型持续的能力外溢，正在系统性地动摇垂直模型和传统工业生产流程的价值根基。 01 高效低价 看懂这场冲击的前提，是拆开 GPT-6.3 Astra 生成霸王龙的黑盒。 它走的完全迥异于 Sora 那种像素级视频生成路线，也不同于直接吐出网格的原生 3D 生成模型。GPT-6.3 Astra 实质上扮演了一个不知疲倦的程序员。它在开源三维软件 Blender 里，通过",
+      "source": "极客公园",
+      "tags": [
+        "cn",
+        "product"
+      ],
+      "published_ts": 1797261270.0,
+      "published": "2026-12-14T15:14:30+00:00",
+      "score": 7,
+      "reason": "该新闻详细披露GPT-6.3 Astra在3D、内容生成领域的效率与成本优势，属于生成式AI的重要技术进展，对短视频、短剧的AI内容降本提效有较高参考意义。"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "source": "TechCrunch",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797190397.0,
+      "published": "2026-12-13T19:33:17+00:00",
+      "score": 6,
+      "reason": "该新闻涉及头部大模型产品Claude的用户核心需求调研，属于AI大模型相关领域，可为我方AI产品的用户需求优化提供参考。"
+    },
+    {
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "summary": "Today, I&#8217;m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack [&#8230;]",
+      "source": "The Verge AI",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "published_ts": 1797260400.0,
+      "published": "2026-12-14T15:00:00+00:00",
+      "score": 6,
+      "reason": "该内容提及AI Agent相关产业动态，属于战略覆盖的生成式AI、AI Agent相关领域，具备一定参考价值。"
+    },
+    {
+      "title": "A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations (Cecilia Kang/New York Times)",
+      "url": "https://www.techmeme.com/261214/p16#a261214p16",
+      "summary": "Cecilia Kang / New York Times : A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations &nbsp; &mdash;&nbsp; The report is intended to guide the development of A.I. safety regulations for children.&nbsp; &mdash;&nbsp; A scientific panel commissioned &hellip;",
+      "source": "Techmeme",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797248103.0,
+      "published": "2026-12-14T11:35:03+00:00",
+      "score": 6,
+      "reason": "该新闻为联合国发布针对儿童的AI风险指引报告，属于AI领域相关监管导向信息，可为我方面向未成年人的内容产品、AI功能的合规优化提供参考。"
+    },
+    {
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "summary": "I’m Archit, and I created AgentJam ( https://agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https://youtu.be/tOZc3SI-F5w I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have. AgentJam allows you to build agents significantly faster by giving agents the a",
+      "source": "Hacker News (front)",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797263447.0,
+      "published": "2026-12-14T15:50:47+00:00",
+      "score": 6,
+      "reason": "该新闻发布了支持AI Agent跨交互通信的新产品，属于AI Agent领域的前沿产品动态，可为我方相关AI Agent功能的迭代提供参考。"
+    },
+    {
+      "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+      "url": "https://www.mjanssen.nl/devbeacon/",
+      "summary": "Article URL: https://www.mjanssen.nl/devbeacon/ Comments URL: https://news.ycombinator.com/item?id=50891117 Points: 6 # Comments: 0",
+      "source": "Hacker News (front)",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797261328.0,
+      "published": "2026-12-14T15:15:28+00:00",
+      "score": 6,
+      "reason": "该新闻涉及AI coding Agent相关产品，属于战略覆盖的AI Agent领域，可为相关AI工具研发提供参考。"
+    },
+    {
+      "title": "Nonprofits Urge Schools Not to Give Up AI Claims Against Google",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/nonprofits-urge-schools-not-to-give-up-ai-claims-against-google",
+      "summary": "YouTube agreed to pay a Kentucky school district more than $2 million in May to settle claims that it hurt students’ mental health. In exchange, the district relinquished any claims against YouTube’s parent company, Google, going forward — including potential demands related to its aggressive AI push into schools.",
+      "source": "Bloomberg Technology",
+      "tags": [
+        "tech",
+        "business"
+      ],
+      "published_ts": 1797256819.0,
+      "published": "2026-12-14T14:00:19+00:00",
+      "score": 6,
+      "reason": "该新闻涉及YouTube所属谷歌的AI相关诉讼动向，属于内容平台相关的监管类动态，对今日头条等内容产品的合规风险防控有参考意义。"
+    },
+    {
+      "title": "Data Center Critics Run Up Against China Chip Hawks",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/data-center-critics-run-up-against-china-chip-hawks",
+      "summary": "Limits on US data centers clash with plans for overseas limits on AI chip sales",
+      "source": "Bloomberg Technology",
+      "tags": [
+        "tech",
+        "business"
+      ],
+      "published_ts": 1797249720.0,
+      "published": "2026-12-14T12:02:00+00:00",
+      "score": 6,
+      "reason": "该新闻涉及AI芯片出口管制相关政策动向，属于AI大模型领域的外部监管环境相关信息，对公司AI相关业务的供应链布局有参考意义。"
+    },
+    {
+      "title": "iSoftStone and Huawei Launch First Agent Appliance Built on MindAgent at Ascend Conference",
+      "url": "https://pandaily.com/isoftstone-huawei-mindagent-agent-appliance-ascend-950",
+      "summary": "iSoftStone and Huawei launched an agent appliance built on Huawei's MindAgent, combining Ascend 950-series servers with an openEuler-based AI operating system and CANN.",
+      "source": "Pandaily",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1797214337.0,
+      "published": "2026-12-14T02:12:17+00:00",
+      "score": 6,
+      "reason": "该新闻涉及AI Agent硬件产品发布，属于战略覆盖的AI Agent相关领域，可作为行业动态参考。"
+    },
+    {
+      "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+      "url": "https://arxiv.org/abs/2612.17348",
+      "summary": "arXiv:2612.17348v1 Announce Type: new Abstract: Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released row the correct tool is the first of ten candidates; GPQA Diamond has been reported to fix its answer the same way (Xu et al., 2026). If the answer never moves, the benchmark cannot distinguish a model that reads the request from one that always names the first candidate. Either would score well. We tested this by ",
+      "source": "arXiv cs.CL",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 6,
+      "reason": "该论文聚焦大模型工具选择的位置偏差问题，属于AI大模型技术研究范畴，对优化大模型工具调用能力有参考价值。"
+    },
+    {
+      "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+      "url": "https://arxiv.org/abs/2612.17349",
+      "summary": "arXiv:2612.17349v1 Announce Type: new Abstract: Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation. We evaluate four instruction-tuned models (Qwen 2.5-7B, Mistral 7B, Llama 3.1-8B, Gemma-2-9B) across four NLG tasks (summarisation, dialogue, data-to-text, simplification) and five quantization conditions (4-bit AWQ/GPTQ/GGUF, 2-bit GGUF, 16-bit baseline), measuring lexical accuracy (ROUGE), syntactic well",
+      "source": "arXiv cs.CL",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 6,
+      "reason": "该论文研究大模型量化对不同语言能力的差异化影响，属于AI大模型部署优化相关技术，对提升大模型推理效率有参考意义。"
+    },
+    {
+      "title": "DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks",
+      "url": "https://arxiv.org/abs/2612.17467",
+      "summary": "arXiv:2612.17467v1 Announce Type: new Abstract: Softmax attention never assigns an exact zero, so every token mixes with every earlier one and each layer pulls representations toward a common average. We measure this pull with the Dobrushin coefficient $\\rho$ of each attention matrix ($\\rho<1$ means the layer contracts): dense attention contracts in every model we trained, most in the deepest (mean $\\rho=0.766\\pm0.004$ over 48 layers). To reduce this overlap without losing the distant context, we propose DSALT (Dynamic Sparse Attention with Landmark Tokens): each token attends to a local windo",
+      "source": "arXiv cs.CL",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 6,
+      "reason": "该论文提出新型稀疏注意力机制，属于AI大模型核心技术突破，可用于优化长文本处理能力，对内容类产品有潜在价值。"
+    },
+    {
+      "title": "When High Accuracy Misleads: Unequal False-Positive Risk and Bias in AI-Text Detection",
+      "url": "https://arxiv.org/abs/2612.17477",
+      "summary": "arXiv:2612.17477v1 Announce Type: new Abstract: AI-text detectors are increasingly studied for educational assessment. Of their two errors, one falls on the student: a false positive, where authentic work is marked as AI-generated. Detectors are judged by overall accuracy, which counts the mistakes but not who they fall on. We examine this with PROBE (Protocol for Robustness and Bias Evaluation), holding out one of 15 topics at a time from 44{,}861 student assignments and scoring only the topic withheld. Every verdict is joined to the grade an independent rater gave the same work. False-positi",
+      "source": "arXiv cs.CL",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 6,
+      "reason": "该研究聚焦AI文本检测的误报偏见问题，属于AI内容生成相关的技术研究，对我们平台的AI生成内容审核治理有参考意义。"
+    },
+    {
+      "title": "YouTube adds GIFs in comments on mobile",
+      "url": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/",
+      "summary": "The platform also added a built-in camera and teleprompter in its Create app and is testing a new incentive system for livestreams.",
+      "source": "Social Media Today",
+      "tags": [
+        "social",
+        "platform"
+      ],
+      "published_ts": 1797208419.0,
+      "published": "2026-12-14T00:33:39+00:00",
+      "score": 6,
+      "reason": "YouTube在移动端评论区新增GIF功能、直播测试新激励体系，属于短视频/直播领域头部平台的产品动态，对我们的短视频、直播业务有竞品参考价值。"
+    },
+    {
+      "title": "TikTok releases 2027 trends forecast",
+      "url": "https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/",
+      "summary": "The platform examined nine recent cultural shifts and showcased how marketers can use these themes to connect with users next year.",
+      "source": "Social Media Today",
+      "tags": [
+        "social",
+        "platform"
+      ],
+      "published_ts": 1797208215.0,
+      "published": "2026-12-14T00:30:15+00:00",
+      "score": 6,
+      "reason": "TikTok发布2027年内容趋势预测，属于短视频信息流领域头部平台的行业趋势研判，对我们的内容生态运营、信息流推荐策略有参考意义。"
+    },
+    {
+      "title": "Algorithmic feeds fuel regret among US social media users",
+      "url": "https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/",
+      "summary": "Scrolling on Instagram, TikTok and Facebook ranked as one of the most regretted activities, according to a new report from Verasight.",
+      "source": "Social Media Today",
+      "tags": [
+        "social",
+        "platform"
+      ],
+      "published_ts": 1797204003.0,
+      "published": "2026-12-13T23:20:03+00:00",
+      "score": 6,
+      "reason": "研究指出算法信息流引发美国用户后悔情绪，属于信息流推荐领域的行业用户反馈动态，对我们优化海外信息流产品体验、规避用户负面感知有参考价值。"
+    },
+    {
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "summary": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its sha",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 6,
+      "reason": "该研究涉及AI Agent的可复用技能学习技术，属于我们关注的AI Agent方向，可探索用于内容生产、推荐相关的Agent能力优化。"
+    },
+    {
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "url": "https://arxiv.org/abs/2612.17453",
+      "summary": "arXiv:2612.17453v1 Announce Type: new Abstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretation errors, and perceptual information loss further limit memory reliability. We introduce OmniMemory, a training-free framework that builds evolving audiovisual memory with a unified omnimodal model. Progressive construction propagates scene and ent",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 6,
+      "reason": "该研究面向长程交互助手的全模态统一记忆技术，属于AI应用相关方向，可用于优化长内容交互、个性化内容推荐的用户记忆能力。"
+    },
+    {
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "url": "https://arxiv.org/abs/2612.17495",
+      "summary": "arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a result, these environments are far simpler than the real services they imitate. To close this gap, we propose scaling world complexity, which raises two challenges. First, source documentation such as API references describes a service's interface rather than its world. Second, complex worlds call ",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 6,
+      "reason": "该研究聚焦大语言模型工具使用Agent的环境复杂度扩展技术，属于AI Agent相关技术，可支撑内容创作类Agent的训练优化。"
+    },
+    {
+      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "url": "https://arxiv.org/abs/2612.17637",
+      "summary": "arXiv:2612.17637v1 Announce Type: new Abstract: AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: observing their consequences without exposing their side effects. Because live writes can be irreversible, current practice replaces real tools with mocks, which lack live state and drift from real service behavior. We present ToolVisor, which makes live write tools safe for speculative execution by virtualizing tool interfaces rather than the underlying services. Without releasing writes or replicati",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 6,
+      "reason": "该研究针对AI Agent的工具调用虚拟化执行技术，属于AI Agent相关方向，可提升内容创作类Agent调用外部工具的安全性与稳定性。"
+    },
+    {
+      "title": "Agencies race to stay ahead of demand for AI visibility creator marketing fixes",
+      "url": "https://digiday.com/marketing/agencies-race-to-stay-ahead-of-demand-for-ai-visibility-creator-marketing-fixes/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "summary": "As AI visibility sourcing continues to morph, companies like Publicis are building departments designed to influence AI chatbots and agents through influencer marketing.",
+      "source": "Digiday",
+      "tags": [
+        "media",
+        "ads"
+      ],
+      "published_ts": 1797224460.0,
+      "published": "2026-12-14T05:01:00+00:00",
+      "score": 6,
+      "reason": "该新闻涉及面向AI Agent的营销相关布局，属于AI应用范畴，可为我方内容平台的AI相关营销玩法提供参考。"
+    },
+    {
+      "title": "同德推出旗下首款迷你主机：RTX Spark N1X 芯片",
+      "url": "https://www.ithome.com/1/041/809.htm",
+      "summary": "IT之家 12 月 14 日消息，同德（Palit）今日发布旗下首款迷你主机。该产品采用英伟达 RTX Spark 芯片，预装 Windows 11 操作系统，面向开发者、内容创作者、游戏玩家及 AI 爱好者。 据IT之家了解， 这款迷你主机搭载英伟达 RTX Spark N1X 超级芯片 ，集成 20 核英伟达 Grace CPU 和 Blackwell 架构的 RTX GPU。FP4 AI 算力最高可达 1 PFLOPS（每秒 1000 万亿次浮点运算），拥有最高 128GB LPDDR5X 统一内存。 同时，该产品可通过 LM Studio 或 Ollama 等应用本地部署大模型。得益于对英伟达 CUDA 的原生支持，开发者还可以使用 GPU 加速工具评估受支持的英伟达 Nemotron 模型，或借助 Unsloth 对兼容的模型进行微调。",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797261538.0,
+      "published": "2026-12-14T15:18:58+00:00",
+      "score": 6,
+      "reason": "该产品支持本地部署大模型，属于AI相关硬件产品，可为旗下内容生成类AI应用的本地部署场景提供参考。"
+    },
+    {
+      "title": "苹果 CEO 特努斯称每天多次使用 Siri AI，否认苹果在 AI 领域被动",
+      "url": "https://www.ithome.com/1/041/773.htm",
+      "summary": "IT之家 12 月 14 日消息，据德国 OMR 播客当地时间 12 月 12 日报道，苹果首席执行官约翰・特努斯（John Ternus）在柏林接受 OMR 创始人 Philipp Westermeyer 访谈时表示，自己每天多次使用 Siri AI 查找手机上的内容，并否认苹果在人工智能领域采取被动角色。 特努斯在访谈中称，自己“每天用 Siri AI 很多次，来找我手机上的东西”。他还举例称，录制访谈当天早上，自己研究不出酒店房间里的咖啡机如何开启，便询问 Siri AI，后者给出了操作方法。谈及外界对苹果 AI 战略的质疑，特努斯回应称“ 我不认为我们在扮演被动角色 ”。他表示，苹果不想为技术而技术，由于苹果是一家产品公司，因此在 AI 问题上聚焦应用，“为人们打造真正出色的功能和体验”。 特努斯同时承认 AI 带来的风险。他表示从网络安全角度看 AI 存在风险，它“很擅长查找软件漏洞”，因此苹果高度重视安全，“必须确保人们的个人数据保持私密”。 IT之家注意到，本次访谈是特努斯就任 CEO 后首次访德。特努斯此行走访慕尼黑与柏林，并出席苹果欧洲首个开发者中心开幕活动。受苹果与欧盟委员会围绕《数字市场法》（DMA）的争议影响，Siri AI 目前在欧盟地区的 iPhone 和 iPad 上不可用。苹果在慕尼黑设有超过 2000 名员工的研发中心， 是其在欧洲大陆最大的研发基",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797253443.0,
+      "published": "2026-12-14T13:04:03+00:00",
+      "score": 6,
+      "reason": "该新闻涉及苹果AI产品Siri的最新战略表态，属于AI应用领域的头部厂商动态，具备行业参考价值。"
+    },
+    {
+      "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517135.html",
+      "summary": "Infra要从GPU Maxxing转向Token Maxxing",
+      "source": "量子位",
+      "tags": [
+        "cn",
+        "ai"
+      ],
+      "published_ts": 1797232212.0,
+      "published": "2026-12-14T07:10:12+00:00",
+      "score": 6,
+      "reason": "该新闻涉及AI大模型算力底座的技术演进方向，可为我方大模型相关技术布局提供行业参考。"
+    },
+    {
+      "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517036.html",
+      "summary": "让Agent主动适应人的习惯",
+      "source": "量子位",
+      "tags": [
+        "cn",
+        "ai"
+      ],
+      "published_ts": 1797223909.0,
+      "published": "2026-12-14T04:51:49+00:00",
+      "score": 6,
+      "reason": "该新闻涉及AI产品、Agent交互的行业趋势观点，可为我方AI相关产品的迭代方向提供行业参考。"
+    },
+    {
+      "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
+      "url": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "当每一个看似离谱的小念头都能在社区里立刻收到真人的回响，创造回到了年轻人手里。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "tags": [
+        "cn",
+        "product"
+      ],
+      "published_ts": 1797240636.0,
+      "published": "2026-12-14T09:30:36+00:00",
+      "score": 6,
+      "reason": "该内容涉及大模型辅助内容创作、内容社区用户共创的新趋势，可为今日头条等产品的社区生态运营提供参考。"
+    },
+    {
+      "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
+      "url": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "AI 手机的先行者退场 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "tags": [
+        "cn",
+        "product"
+      ],
+      "published_ts": 1797221533.0,
+      "published": "2026-12-14T04:12:13+00:00",
+      "score": 6,
+      "reason": "该内容涉及AI智能体服务相关的行业动态，属于AI应用领域的重要厂商动向，具备参考价值。"
+    },
+    {
+      "title": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
+      "url": "https://www.tmtpost.com/8239840.html",
+      "summary": "你遵从Anthropic的使命，那你就是高“纯洁度”群体",
+      "source": "钛媒体",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797242267.0,
+      "published": "2026-12-14T09:57:47+00:00",
+      "score": 6,
+      "reason": "该内容涉及头部AI企业Anthropic的AI治理相关新动态，属于AI大模型领域的重要行业动向，可为我方AI相关业务的合规与治理提供参考。"
+    },
+    {
+      "title": "AI如此强大，但大众并没有真正拥有它",
+      "url": "https://www.tmtpost.com/8239426.html",
+      "summary": "陈大年认为，云端大模型实现不了AI普惠，本地模型才是AI真正普惠人类的唯一出路。",
+      "source": "钛媒体",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797237968.0,
+      "published": "2026-12-14T08:46:08+00:00",
+      "score": 6,
+      "reason": "该内容涉及AI普惠方向的行业观点，探讨本地大模型的发展价值，可为我方AI相关产品的落地路径规划提供参考。"
+    },
+    {
+      "title": "AI摧毁数学一间屋，但数学还有一个宇宙",
+      "url": "https://36kr.com/p/4112243841779465?f=rss",
+      "summary": "采访丨 兰杰 王欣逸 邓咏仪 文丨 兰杰 编辑丨 张雨忻 来源丨 智能涌现（ID：AIEmergence） 在北大未名湖畔一处仿照清代建筑风格的古朴庭院内，一批代表着智力与学历巅峰的数学系博士生，围坐在一起讨论最前沿的数学难题，他们每个人的电脑上都放着最新版ChatGPT，打开聊天框，里面是自己新课题的推导过程。 这批学生中的一位，一度花费一个多月时间研究出一套数学算法，但AI只用几小时就做到了，而且方法更优。滚动的代码高效地替代了艰深的推理过程。 过去几个月，他发论文的效率从数年一篇变成了一月两篇——两篇是arXiv网站（开放获取学术论文的预印本平台）的投递极限，不是他和AI的生产极限。 这或许是最积极拥抱AI的一撮数学人，但毋庸置疑的是，AI的影响已经扩散到数学的每一个角落，并在11月20日迎来了一次大爆发。 167年前，数学家波恩哈德·黎曼（Bernhard Riemann）当选为柏林科学院的通信院士。按照惯例，他需要提交一份学术报告作为答谢。他提交的论文是《论小于给定数值的素数个数》，篇幅极短，仅有8页，这就是“黎曼猜想”的源头。 过去的167年间，数学家们将黎曼猜想视作数学领域最高的一座山峰，穷尽一生的时间去攀登它，这里面包括了“数学界的亚历山大”大卫·希尔伯特（David Hilbert），据说他曾戏言，如果自己能在500年后重返人间，最想问的问题就是“黎曼猜想是否已被",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797263479.0,
+      "published": "2026-12-14T15:51:19+00:00",
+      "score": 6,
+      "reason": "该新闻涉及AI在学术科研场景的应用实践，可参考其AI提效逻辑为平台内容生产、网文创作等场景的AI工具优化提供思路。"
+    },
+    {
+      "title": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
+      "url": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797263901.0,
+      "published": "2026-12-14T15:58:21+00:00",
+      "score": 6,
+      "reason": "该内容围绕AI Agent时代的云计算架构展开讨论，可为旗下内容类Agent相关业务的底层资源规划提供参考。"
+    },
+    {
+      "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
+      "url": "https://tldr.tech/ai/2026-12-14",
+      "summary": "",
+      "source": "TLDR AI",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1797206400.0,
+      "published": "2026-12-14T00:00:00+00:00",
+      "score": 6,
+      "reason": "该内容提及多款前沿大模型产品动态，属于战略关注的AI大模型领域，可跟踪行业大模型技术迭代趋势。"
+    },
+    {
+      "title": "奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌",
+      "url": "https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html",
+      "summary": "要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小时做AI视频，月入10万元，副业远超主业 7.业内人士称魅族手机用 Flyme 系统一直需要交钱 8.苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号 今日头条 三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 12月13日消息，近日，三星电子会长李在镕的长女李元珠（音译，英文名 Madison Lee）已入职全球科技巨头谷歌。报道称，业内人士透露，李元珠本周已在谷歌位于美国硅谷的总部开始工作，担任数据科学家一职。不过，目前尚无信息显示她具体参与哪些业务或项目，也没有公开证据表明此次入职与三星电子和谷歌之间的商业合作存在直接联系。 李元珠出生于2004年，今年从美国芝加哥大学毕业，曾就读于韩国首尔龙山国际学校和美国著名私立学校乔特罗斯玛丽霍尔中学，在芝加哥大学主修数据科学。在芝加哥大学就读期间，她曾在半导体公司高通等企业实习，并参与过多个数据科学项目。 谷歌既是三星电子重要的商业伙伴，同时也是竞争对手。三星Galaxy手机搭载谷歌安卓系统，而两家企业分别凭借",
+      "source": "雷峰网",
+      "tags": [
+        "cn",
+        "ai"
+      ],
+      "published_ts": 1797230460.0,
+      "published": "2026-12-14T06:41:00+00:00",
+      "score": 6,
+      "reason": "该内容提及普通人利用AI视频副业月入10万的案例，属于战略关注的AI生成内容相关方向，对探索AI辅助短视频、短剧生产有参考意义。"
+    },
+    {
+      "title": "九章云极亮相 GITEX GLOBAL 2026：算力建在本地 效率算到每瓦",
+      "url": "https://www.leiphone.com/category/chips/3Bd7lmv9Qjo9VLby.html",
+      "summary": "12月7日至11日，第46届 GITEX GLOBAL 在迪拜举行。九章云极 DataCanvas 参展，围绕主权 AI 与 AI 工厂两条主线，展示一套可在本地部署、可由本地伙伴运营、按实际用量结算的智算云能力。 本届展会首次将展览迁至迪拜博览城的迪拜展览中心，官方主题定为“The Global Reset 2027 – Through a New Lens”，同时新设 GITEX Super Data Centre 展区，专供 AI 算力与数据中心基础设施展示。 &nbsp; &nbsp; 九章云极将主题中的“重置”理解为需求结构的一次调整。全球每天产生的 Token 已远超人类直接输入的量，绝大部分发生在机器与机器之间，由 Agent 调用 Agent、系统调用系统产生。这部分流量不被用户直接感知，却持续消耗算力与电力，也决定了基础设施应当按何种形态建设。 这种调整同样出现在政策语言里。在迪拜，“主权 AI”被反复提及，其实际含义，是算力的使用权与账目回归使用它的国家和企业。主权 AI 落到具体处，是基础设施建在本地、数据留在本地、使用过程可被审计。上述要求叠加之后，问题从“向谁租”转为“建在哪、由谁运营、账目如何核算”。 需求结构的变化与治理框架的收紧，共同推高了基础设施的建设量级。据麦肯锡测算，到 2030 年，全球数据中心基础设施的资本支出将接近 7 万亿美元，约 6.",
+      "source": "雷峰网",
+      "tags": [
+        "cn",
+        "ai"
+      ],
+      "published_ts": 1797213540.0,
+      "published": "2026-12-14T01:59:00+00:00",
+      "score": 6,
+      "reason": "该新闻涉及AI大模型相关的智算云基础设施动态，属于AI领域相关信息，可为字节系AI相关业务的算力布局提供行业参考。"
+    },
+    {
+      "title": "DeepSeek Harness adds messaging app support for assigning AI tasks",
+      "url": "https://technode.com/2026/12/14/deepseek-harness-adds-messaging-app-support-for-assigning-ai-tasks/",
+      "summary": "DeepSeek has released the first candidate version of Harness 0.3.0, adding an experimental messaging plugin that lets users send tasks to AI agents through QQ, Telegram, Feishu and Lark. Users can create or connect bots by scanning a QR code and exchange text, formatted content and media in private or group chats. The December 12 [&#8230;]",
+      "source": "TechNode",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1797231709.0,
+      "published": "2026-12-14T07:01:49+00:00",
+      "score": 6,
+      "reason": "DeepSeek更新的Harness版本新增了AI Agent的多通讯平台任务分配能力，属于AI Agent领域的产品动态，可为相关AI应用优化提供参考。"
+    },
+    {
+      "title": "豆包手机，没能扛过 2026",
+      "url": "http://www.geekpark.net/news/375362",
+      "summary": "对今年的 AI Agent 手机来讲，可能最符合用户想象的实际使用体验，就是一句自然语言指令，就能让 AI 识别手机屏幕上的内容，代替人手去点击和滑动，帮用户在各个应用里办完一件事。 GUI Agent 技术是这个目标最具象化的实现路径，这一点也成了两代豆包手机最核心的卖点，同时也是重重争议的风暴中心。 12 月 14 日， 豆包手机助手团队发布公告，宣布「因功能调整」，将于当晚 22 时下线系统级智能体服务，其中就包括图形界面智能体（GUI Agent）等功能。 豆包手机助手团队的下线公告｜图片来源：微博用户 @白徵明 这次下线涉及两款机型，分别是去年年底少量发售的工程样机努比亚 M153，以及今年 9 月 16 日发布并开卖的努比亚 NaviX Ultra。后者起售价 5999 元，是第一款搭载豆包手机助手消费者版的手机。 努比亚 NaviX Ultra｜图片来源：中兴通讯 按照公告的说法，下线之后，这两款手机上的豆包 App 和语音助手仍可正常使用。但从 9 月 16 日正式开卖算起，到 12 月 14 日功能下线，一共只有 89 天。 公告里给出的下线理由只有「因功能调整」五个字。但如果把过去一年里发生的事情连起来看，GUI Agent 这个让 AI 替人点屏幕的功能，其实早就走不下去了。 AI 能点的越来越少 在这纸下线公告出来之前，豆包手机助手能替用户操作的地方，其实已",
+      "source": "极客公园",
+      "tags": [
+        "cn",
+        "product"
+      ],
+      "published_ts": 1797241716.0,
+      "published": "2026-12-14T09:48:36+00:00",
+      "score": 6,
+      "reason": "内容涉及AI Agent相关技术的落地实践动态，属于我们关注的AI应用领域，可为相关AI技术布局提供行业参考。"
+    },
+    {
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "source": "Ars Technica",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797249659.0,
+      "published": "2026-12-14T12:00:59+00:00",
+      "score": 5,
+      "reason": "该新闻涉及AI领域的数据合规相关监管动向，可为我方AI相关业务的数据安全合规建设提供参考。"
+    },
+    {
+      "title": "AI-generated pipelines can pass a demo and still put production data at risk",
+      "url": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk",
+      "summary": "Earlier this year I set out to build LawOnSight, an AI product that helps people understand a legal problem in plain language and then find an attorney who actually handles that kind of case. Behind the chat interface sits a data platform: Attorney and firm records pulled from several public sources, practice-area data, a curated library of legal content the AI draws its answers from, and an API that ties it all together. Read more",
+      "source": "VentureBeat",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "published_ts": 1797262985.0,
+      "published": "2026-12-14T15:43:05+00:00",
+      "score": 5,
+      "reason": "该内容涉及AI应用的数据安全风险相关动态，属于战略覆盖的AI应用领域，有一定参考价值。"
+    },
+    {
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "url": "https://github.com/gnawbit/tabretake",
+      "summary": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools, it replays in a real browser, and exports landscape 16:9 and portrait 9:16 GIFs, MP4s and posters from a single timeline. It runs purely locally, is open source and free, and needs no sign-up. Record",
+      "source": "Hacker News (front)",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1797257409.0,
+      "published": "2026-12-14T14:10:09+00:00",
+      "score": 5,
+      "reason": "该产品支持通过大语言模型指令自动生成应用演示内容，属于生成式AI应用范畴，可为内容自动生产场景提供参考思路。"
+    },
+    {
+      "title": "AI Trade at a ‘Stumbling Point’ After 4 Years, JPMorgan’s Yoder Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-at-a-stumbling-point-says-jpmorgan-s-yoder-video",
+      "summary": "Abby Yoder, US equity strategist at JPMorgan Private Bank, sees “real questions marks around the fundamentals” of the AI trade, but thinks the selloff is “a little bit overdone.” She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+      "source": "Bloomberg Technology",
+      "tags": [
+        "tech",
+        "business"
+      ],
+      "published_ts": 1797255919.0,
+      "published": "2026-12-14T13:45:19+00:00",
+      "score": 5,
+      "reason": "该新闻是金融机构对AI行业发展阶段的关键人物观点，属于AI领域的行业研判信息，可为我们的AI相关业务布局提供行业视角参考。"
+    },
+    {
+      "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+      "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+      "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1797258713.0,
+      "published": "2026-12-14T14:31:53+00:00",
+      "score": 5,
+      "reason": "该新闻是海外政府推出的通用大模型产品动态，属于AI大模型领域的行业动向，可为公司AI产品出海和竞品跟踪提供参考。"
+    },
+    {
+      "title": "Hypervolve Unveils M-RSI Self-Improvement Paradigm and Opens RSI-Compass Benchmark",
+      "url": "https://pandaily.com/hypervolve-m-rsi-self-evolving-research-system-rsi-compass",
+      "summary": "Hypervolve introduced M-RSI, a dual-loop recursive self-improvement paradigm, released a self-evolving research system and open-sourced the RSI-Compass benchmark.",
+      "source": "Pandaily",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1797214336.0,
+      "published": "2026-12-14T02:12:16+00:00",
+      "score": 5,
+      "reason": "该新闻为大模型自改进范式相关技术突破，属于AI大模型领域的前沿动态，具备一定参考价值。"
+    },
+    {
+      "title": "Text-Enhanced Mask Probability Optimization for Long-Horizon Span-to-Span Attribution",
+      "url": "https://arxiv.org/abs/2612.17469",
+      "summary": "arXiv:2612.17469v1 Announce Type: new Abstract: Auditing language models that answer from text far earlier in the sequence requires tracing a generated span to the earlier text it depends on, which may lie in a long prompt or in the response itself, far from the span being explained. We formulate this as \"long-horizon span-to-span attribution\": the effect of intervening on selected source spans on a fixed later target span, with all other recorded text held unchanged. Propagation-based methods score sources from internal computation and need differentiable or architecture-specific access, whil",
+      "source": "arXiv cs.CL",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 5,
+      "reason": "该论文研究长跨度文本归因优化技术，属于大模型可解释性相关方向，对内容溯源、合规审核场景有一定参考意义。"
+    },
+    {
+      "title": "Reasoning and learning about injected concepts in language models",
+      "url": "https://arxiv.org/abs/2612.17471",
+      "summary": "arXiv:2612.17471v1 Announce Type: new Abstract: Language models can, on occasion, correctly answer questions about \"injected concepts\", i.e., steering vectors added to their activations. This capability, however, remains fragile across models and prompts, leaving open how far it generalizes. To investigate this, we test whether in-context examples help models (i) report properties of the injections and (ii) condition their responses on the identification of specific injected concepts. First, we query models about the magnitude of the injection. Second, we ask them to classify whether an inject",
+      "source": "arXiv cs.CL",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 5,
+      "reason": "该研究聚焦大语言模型注入概念的推理能力，属于AI大模型相关技术研究，对内容生成类AI应用的能力优化有潜在参考价值。"
+    },
+    {
+      "title": "A lawsuit alleges creators get less than half of what fans pay for Super Chats, after YouTube and Apple take their cuts",
+      "url": "https://www.tubefilter.com/2026/12/13/youtube-lawsuit-super-chat-apple-fees/",
+      "summary": "Legal firm Morgan &#38; Morgan is one of YouTube&#8216;s most prolific creator sponsors. It&#8217;s doled out thousands of dollars to hundreds of channels. And now, it&#8217;s representing the plaintiff in a proposed class-action lawsuit that accuses YouTube of misleading consumers about how much fan purchases like Super Chats and Super Thanks actually benefit creators. Liam [&#8230;] Visit Tubefilter for more great stories.",
+      "source": "Tubefilter",
+      "tags": [
+        "video",
+        "creator"
+      ],
+      "published_ts": 1797221116.0,
+      "published": "2026-12-14T04:05:16+00:00",
+      "score": 5,
+      "reason": "YouTube面临Super Chat分成相关集体诉讼，属于直播领域头部平台的监管/合规相关动态，对我们的直播分成体系合规设计有参考意义。"
+    },
+    {
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "summary": "arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality. To address this gap, we introduce a Partial Information Decomposition (PID) framework for characterizing the reasoning information spectrum of MLLMs. At each reasoning step, we decompose multimodal",
+      "source": "arXiv cs.AI",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 5,
+      "reason": "该研究聚焦多模态大模型的推理机制拆解，属于生成式AI相关技术，可支撑多模态内容生成、信息流多模态推荐的技术优化。"
+    },
+    {
+      "title": "Good chance ‘major banks will get taken down’, says ‘godfather of AI’ Geoffrey Hinton",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377923/good-chance-major-banks-will-get-taken-down-says-godfather-ai-geoffrey-hinton",
+      "summary": "Advanced artificial intelligence could devise cyberattacks capable of bringing down major banks, Nobel laureate Geoffrey Hinton has warned, after concerns about AI’s ability to uncover weaknesses in widely used cryptography rattled cryptocurrency markets and lifted cybersecurity shares. “I think there’s a good chance that major banks will get taken down,” said Hinton, known as the “godfather of AI”, in an interview with the Future of Life Institute released on Friday. Banks could defend...",
+      "source": "SCMP Tech",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1797217214.0,
+      "published": "2026-12-14T03:00:14+00:00",
+      "score": 5,
+      "reason": "该新闻是AI领域关键人物Geoffrey Hinton关于AI安全的观点，属于战略相关的AI领域关键人物观点范畴，可为我方AI应用的安全风险防控提供参考。"
+    },
+    {
+      "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
+      "url": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "好游戏需要好舞台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "tags": [
+        "cn",
+        "product"
+      ],
+      "published_ts": 1797241788.0,
+      "published": "2026-12-14T09:49:48+00:00",
+      "score": 5,
+      "reason": "该内容涉及AI时代开发者生态相关观点，和AI产业发展方向相关，具备一定参考性。"
+    },
+    {
+      "title": "AI编程赛道，正在向头部集中",
+      "url": "https://www.tmtpost.com/8240108.html",
+      "summary": "模型厂商每往前走一步，留给中间层创业者的空间就少一分。",
+      "source": "钛媒体",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797255469.0,
+      "published": "2026-12-14T13:37:49+00:00",
+      "score": 5,
+      "reason": "该内容涉及AI编程赛道的行业格局趋势，属于AI应用领域的产业动态，具备一定参考性。"
+    },
+    {
+      "title": "飞渡科技何文武：AI必须学会在真实世界里做决策｜赵何娟Talk",
+      "url": "https://www.tmtpost.com/8237394.html",
+      "summary": "画面只需打动眼睛，但世界必须经得起物理规律的检验。",
+      "source": "钛媒体",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797245206.0,
+      "published": "2026-12-14T10:46:46+00:00",
+      "score": 5,
+      "reason": "该内容涉及AI决策相关的行业观点，属于AI领域的前沿方向探讨，可为我方AI相关产品研发提供参考思路。"
+    },
+    {
+      "title": "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万",
+      "url": "https://www.tmtpost.com/8239630.html",
+      "summary": "AI时代，普通人做游戏究竟需要什么？",
+      "source": "钛媒体",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797237867.0,
+      "published": "2026-12-14T08:44:27+00:00",
+      "score": 5,
+      "reason": "该内容涉及AI赋能内容创作的商业落地案例，属于生成式AI应用相关领域，可为我方AI辅助内容生产相关业务提供参考思路。"
+    },
+    {
+      "title": "8点1氪丨OpenAI据悉计划最早于2027年初IPO；奥迪A6L跌至26万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号",
+      "url": "https://36kr.com/p/4111312497690112?f=rss",
+      "summary": "今日热点导览 MiniMax订阅上线DeepSeek Flash模型 宗馥莉拟布局新品牌“哈兜兜”“呦yo快线” 追觅回应旗下多家公司股权冻结 深证成指、创业板指、深证100、创业板50等指数将于12月14日调样 OpenAI据悉计划最早于2027年初IPO 大新闻 奥迪A6L跌至26万，换代后月销不到5000辆 曾经动辄四五十万元的豪华行政级轿车奥迪A6L，如今正经历量价双跌。目前经销商端A6L最低26万元起。奥迪经销商销售人员表示，上述26万元起的车型为第八代（C8）A6L豪华动感型，此前终端优惠后售价一度低至26万元，目前该车型已售罄停产，第八代A6L中，45 TFSI臻选动感型仍在售，裸车价27万元，落地价不到30万元。懂车帝数据显示，今年11月，奥迪A6L销量为4800辆，在同期全部乘用车车型销量排名中列第107位。而在2025年12月，A6L曾达到19138辆的阶段高点。对比之下，A6L的同级竞争对手，宝马5系11月销量6793辆，奔驰E级销量8552辆，二者环比均有小幅上升。（蓝鲸新闻） 苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号 为纪念苹果公司成立50周年，一台由公司联合创始人之一史蒂夫·乔布斯亲笔写下编号的Apple-1电脑将于明年1月16日拍卖，预计拍价将达到100万美元。 Apple-1电脑是苹果公司1976年7月推出的初代电脑，也是苹果公司的第",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797206818.0,
+      "published": "2026-12-14T00:06:58+00:00",
+      "score": 5,
+      "reason": "该新闻提及OpenAI计划IPO的重要AI行业动态，属于AI大模型领域的头部企业关键动态，具备行业参考价值。"
+    },
+    {
+      "title": "从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京",
+      "url": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797260400.0,
+      "published": "2026-12-14T15:00:00+00:00",
+      "score": 5,
+      "reason": "该内容围绕可控AI原生架构治理展开，可为旗下各类AI内容相关产品的合规稳定运行提供技术参考。"
+    },
+    {
+      "title": "AI Computers",
+      "url": "https://stratechery.com/2026/ai-computers/",
+      "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+      "source": "Stratechery",
+      "tags": [
+        "strategy"
+      ],
+      "published_ts": 1797248743.0,
+      "published": "2026-12-14T11:45:43+00:00",
+      "score": 5,
+      "reason": "该内容探讨AI驱动的新计算范式，属于AI大模型相关的行业趋势，对产品布局多端AI服务有一定参考意义。"
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+      "source": "Simon Willison",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "published_ts": 1797205515.0,
+      "published": "2026-12-13T23:45:15+00:00",
+      "score": 5,
+      "reason": "该工具可辅助AI Agent生成工作视频，属于AI Agent相关的技术工具动态，可为相关AI应用开发提供参考。"
+    },
+    {
+      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "summary": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
+      "source": "Lenny's Newsletter",
+      "tags": [
+        "product"
+      ],
+      "published_ts": 1797264117.0,
+      "published": "2026-12-14T16:01:57+00:00",
+      "score": 5,
+      "reason": "该播客内容涉及GPT-6.3 Astra的相关评测，属于生成式AI领域的行业动态，可为大模型相关业务提供行业视角参考。"
+    },
+    {
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;",
+      "source": "MIT Technology Review",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797253800.0,
+      "published": "2026-12-14T13:10:00+00:00",
+      "score": 4,
+      "reason": "该新闻提及AI克隆人相关的生成式AI应用进展，属于AI应用领域，可为我方AI内容生成相关技术探索提供参考。"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
+      "source": "MIT Technology Review",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797242400.0,
+      "published": "2026-12-14T10:00:00+00:00",
+      "score": 4,
+      "reason": "该新闻详细介绍AI克隆特定职业人群的生成式AI应用模式，属于AI应用领域，可为我方相关AI产品的场景拓展提供参考。"
+    },
+    {
+      "title": "Language Models Demand New Computer Science",
+      "url": "https://arxiv.org/abs/2612.17472",
+      "summary": "arXiv:2612.17472v1 Announce Type: new Abstract: The emergence of large language models (LMs) as versatile problem-solving systems marks a paradigm shift comparable to the advent of digital computers. Traditional computer science provides theoretical foundations for understanding computational processes through complexity theory, algorithms, and formal methods, this position paper argues that language models require their own distinct theoretical framework, termed as Computer Science of Language Models (CSLM). We identify seven fundamental differences between traditional computing and language ",
+      "source": "arXiv cs.CL",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "published_ts": 1797224400.0,
+      "published": "2026-12-14T05:00:00+00:00",
+      "score": 4,
+      "reason": "该文章探讨大语言模型带来的计算机科学范式转变，属于AI大模型领域的行业趋势类观点，具备一定参考意义。"
+    },
+    {
+      "title": "美股大型科技股盘前涨跌不一，Anthropic跌超3%",
+      "url": "https://36kr.com/newsflashes/4112066351417092?f=rss",
+      "summary": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，特斯拉涨超1%，奈飞涨0.45%，谷歌涨0.42%，亚马逊涨0.38%，苹果涨0.25%；Anthropic跌超3%，英伟达跌0.24%，微软跌0.23%，英特尔跌0.22%，Meta跌0.14%。",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1797252612.0,
+      "published": "2026-12-14T12:50:12+00:00",
+      "score": 4,
+      "reason": "该新闻涉及Anthropic、英伟达等全球头部AI企业的资本市场动态，属于AI大模型领域的相关行业资讯。"
+    },
+    {
+      "title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
+      "url": "https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797273505.0,
+      "published": "2026-12-14T18:38:25+00:00",
+      "score": 4,
+      "reason": "该内容涉及AI应用的底层数据库架构工程实践，可为旗下内容类AI产品的底层技术优化提供参考，具备一定相关性。"
+    },
+    {
+      "title": "TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座",
+      "url": "https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1797261674.0,
+      "published": "2026-12-14T15:21:14+00:00",
+      "score": 4,
+      "reason": "该内容介绍AI时代升级的云数据库底座，可为旗下AI相关内容产品的底层存储架构优化提供参考。"
+    }
+  ]
+}
