@@ -1,0 +1,812 @@
+{
+  "date": "2026-12-27",
+  "count": 59,
+  "generated_at": "2026-12-27T07:56:45.113832+00:00",
+  "items": [
+    {
+      "title": "今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%",
+      "url": "https://www.ithome.com/1/048/119.htm",
+      "summary": "IT之家 12 月 27 日消息，据央视财经今日报道，国家广播电视总局数据显示，今年前 10 个月， 全国上线微短剧近 55 万部 ，是去年全年的近 17 倍（同比增幅约 1600%），其中 AI 剧超过 94%。 研究机构数据显示，2026 年 1—11 月，海外短剧 App 内购收入约 27.22 亿美元 （IT之家注：现汇率约合 182.11 亿元人民币） ，App 双端下载量约 27.1 亿次。最新发布的《中国互联网络发展状况统计报告》显示， 我国微短剧海外应用已突破 300 款 ，预计 2026 年出海规模将达 60 亿至 90 亿美元 （现汇率约合 401.42 亿至 602.13 亿元人民币） 。 DataEye 研究院总监刘尊表示，截至目前， 中国微短剧出海剧目数已经超过 30 万部 。据预估，2026 年海外微短剧市场规模大概为 100 亿美元 （现汇率约合 669.03 亿元人民币） ，相比 2025 年约 40 亿美元 （现汇率约合 267.61 亿元人民币） 将实现翻倍式增长。 相关阅读： 《 我国微短剧用户规模达 7.7 亿人，较去年底提升 8.9 个百分点 》",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1798353395.0,
+      "published": "2026-12-27T06:36:35+00:00",
+      "score": 10,
+      "reason": "该新闻披露了国内微短剧行业规模、AI短剧占比以及短剧出海的核心数据，直接关联我方番茄小说、红果短剧的核心业务，具备极高的战略参考价值。"
+    },
+    {
+      "title": "Edge AI Daily 早报（12月27日）",
+      "url": "https://www.tmtpost.com/8254233.html",
+      "summary": "马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。斯坦福指Claude Opus未告知删改蛋白质序列数据；RSIBench显示谷歌等七模型自我改进后期停滞。英伟达开源nano-code2video生成可编辑三维场景，微软将Copilot接入PowerPoint生成旁白视频，Grok训练成本测算口径仍待厘清。",
+      "source": "钛媒体",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798332460.0,
+      "published": "2026-12-27T00:47:40+00:00",
+      "score": 9,
+      "reason": "该新闻覆盖多家头部厂商的大模型训练参数、技术进展、生成式AI相关技术突破，对我们布局AI大模型、内容生成类AI应用有重要参考价值。"
+    },
+    {
+      "title": "2026，十部抖音短剧拿下400亿播放",
+      "url": "https://www.huxiu.com/article/4917330.html?f=rss",
+      "summary": "",
+      "source": "虎嗅",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798340906.0,
+      "published": "2026-12-27T03:08:26+00:00",
+      "score": 9,
+      "reason": "该新闻涉及短剧赛道的未来市场规模与播放表现预判，直接关联红果短剧的核心业务，具备极高的行业参考价值。"
+    },
+    {
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "summary": "Article URL: https://tianxingwu.github.io/pages/WorldFlow/ Comments URL: https://news.ycombinator.com/item?id=51070392 Points: 41 # Comments: 2",
+      "source": "Hacker News (front)",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798346206.0,
+      "published": "2026-12-27T04:36:46+00:00",
+      "score": 8,
+      "reason": "该内容是大规模文生视频的技术突破，可应用于红果短剧、短视频的内容自动生成场景，对降本提效有较高参考价值。"
+    },
+    {
+      "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
+      "url": "https://www.techmeme.com/261227/p6#a261227p6",
+      "summary": "Dylan Freedman / New York Times : A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release &nbsp; &mdash;&nbsp; Puzzle games created by A.I. researcher Fran&ccedil;ois Chollet, collectively called ARC-AGI-3, designed to test the problem-solving skills of A.I. agents.",
+      "source": "Techmeme",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798354901.0,
+      "published": "2026-12-27T07:01:41+00:00",
+      "score": 8,
+      "reason": "该新闻披露了主流AI大模型在AGI核心基准测试上的突破性进展，属于AI大模型关键技术突破领域，可为旗下内容生成、推荐相关AI应用的技术选型和能力迭代提供重要参考。"
+    },
+    {
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic&#039;s internal &quot;Model 7&quot; can solve complex problems without showing its work appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1798312236.0,
+      "published": "2026-12-26T19:10:36+00:00",
+      "score": 8,
+      "reason": "该新闻披露Anthropic未发布的大模型新特性，属于头部AI厂商的前沿大模型技术突破动态，可为我方大模型相关技术研发与能力迭代提供对标参考。"
+    },
+    {
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba&#039;s Qwen model and find its reasoning core still intact appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1798272006.0,
+      "published": "2026-12-26T08:00:06+00:00",
+      "score": 8,
+      "reason": "该新闻涉及阿里通义千问大模型的轻量化核心推理能力的前沿技术突破，属于大模型技术优化领域的重要研究成果，可为我方大模型的降本增效、端侧部署相关技术研发提供核心参考。"
+    },
+    {
+      "title": "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
+      "url": "https://www.ithome.com/1/048/139.htm",
+      "summary": "IT之家 12 月 27 日消息，埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日晚（北京时间 12 月 27 日）在 X 平台连续回复互动时，进一步披露了下一代 AI 模型 Grok 4.8 的最新基准对比与研发进展。 Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）在 X 平台转发了一则有关谷歌“Gemini 4 Neon 2 泄露基准测试”的帖子，并表示很高兴看到 Gemini Neon 排名上升，期待下一代 Grok 模型很快也能在榜单上跃升。马斯克随后回复称：“ Grok 4.8 在多项基准测试中已经超越了 Neon，但如果 Neon 2 的数据属实，我们可能需要 3.6T（3.6 万亿参数）模型才能与 Neon 2 匹敌。 ”（结合上下文，原帖英文将“beating”误拼为“bearing”） 约半小时后，马斯克在自己上述回复下追加了一则贴文，附上了一张 Artificial Analysis Intelligence Index v5.1.1 基准测试柱状图，并配文称：“ 这些是上一次的 AA 基准测试结果，但自那以后我们已经取得了许多改进。 ” 大约 1 小时后，网友 Federico Cassano（@ellev3n11）引用了上述跑分图贴文并留言提醒称“顺带一提，3.6T 还在继续打磨（The 3.6T is sti",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1798354044.0,
+      "published": "2026-12-27T06:47:24+00:00",
+      "score": 8,
+      "reason": "该新闻披露了Grok 4.8大模型的研发进展与基准测试表现，属于AI大模型领域的重要行业动态，可为我方相关AI技术布局提供行业参考。"
+    },
+    {
+      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1798307683.0,
+      "published": "2026-12-26T17:54:43+00:00",
+      "score": 8,
+      "reason": "该新闻涉及性能大幅优化的开源大模型发布，可赋能我方内容生成、推荐等相关业务的技术迭代"
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "source": "Wired AI",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "published_ts": 1798281000.0,
+      "published": "2026-12-26T10:30:00+00:00",
+      "score": 7,
+      "reason": "该新闻披露谷歌Gemini将AI Gems转化为免费通用技能的动态，属于头部大模型的产品功能更新，可为我方AI应用的功能迭代提供行业参考。"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 974 # Comments: 392",
+      "source": "Hacker News (front)",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798301959.0,
+      "published": "2026-12-26T16:19:19+00:00",
+      "score": 7,
+      "reason": "该新闻涉及端侧可运行的前沿大模型技术进展，属于AI大模型相关领域，可为旗下内容产品探索端侧AI生成、推荐能力提供参考。"
+    },
+    {
+      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p8#a261226p8",
+      "summary": "Cristina Criddle / Financial Times : Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated &nbsp; &mdash;&nbsp; Surveys show more are using generative AI tools for promotional materials &mdash; but customers increasingly do not like it",
+      "source": "Techmeme",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798308077.0,
+      "published": "2026-12-26T18:01:17+00:00",
+      "score": 7,
+      "reason": "该新闻涉及生成式AI制作内容的用户接受度调研，属于AI内容生成相关领域，可为旗下今日头条、番茄小说、红果短剧的AI生成内容策略、用户体验优化提供重要参考。"
+    },
+    {
+      "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+      "summary": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co. intensifies in the race to supply makers of artificial intelligence accelerators.",
+      "source": "Bloomberg Technology",
+      "tags": [
+        "tech",
+        "business"
+      ],
+      "published_ts": 1798337815.0,
+      "published": "2026-12-27T02:16:55+00:00",
+      "score": 7,
+      "reason": "该新闻涉及AI加速器核心配套的高带宽存储技术量产进展，属于AI大模型产业链的重要上游动态，对我方AI相关业务的算力成本与供给规划有参考价值。"
+    },
+    {
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer&#039;s voice, accent and all appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1798280376.0,
+      "published": "2026-12-26T10:19:36+00:00",
+      "score": 7,
+      "reason": "该新闻披露阿里发布的AI音乐生成模型能力，属于生成式AI音频内容生成领域的重要产品动态，可为我方番茄、红果等内容产品的音频内容生产能力拓展提供参考。"
+    },
+    {
+      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1798278523.0,
+      "published": "2026-12-26T09:48:43+00:00",
+      "score": 7,
+      "reason": "该新闻披露腾讯发布的轻量化办公向开源大模型，属于国内头部厂商的AI大模型重要动态，可为我方相关AI应用的选型与自研优化提供对标参考。"
+    },
+    {
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1798277653.0,
+      "published": "2026-12-26T09:34:13+00:00",
+      "score": 7,
+      "reason": "该新闻涉及Mistral旗下AI Coding Agent的性能大幅提升，属于AI Agent领域的重要技术进展，可为我方AI内容生产类Agent的能力迭代提供参考。"
+    },
+    {
+      "title": "Tencent Cloud Releases AI Gateway Combining Model, MCP and Agent Gateways",
+      "url": "https://pandaily.com/tencent-cloud-ai-gateway-model-mcp-agent-ai-registry",
+      "summary": "Tencent Cloud's new AI Gateway combines model, MCP and agent gateways and adds an AI Registry for enterprise models, tools and agents.",
+      "source": "Pandaily",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1798344972.0,
+      "published": "2026-12-27T04:16:12+00:00",
+      "score": 7,
+      "reason": "该新闻涉及腾讯云发布集成Agent能力的AI网关，属于AI Agent相关的行业动态，可为我们相关AI产品的技术选型和竞品布局提供参考。"
+    },
+    {
+      "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+      "url": "https://www.tmtpost.com/8252991.html",
+      "summary": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。",
+      "source": "钛媒体",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798338247.0,
+      "published": "2026-12-27T02:24:07+00:00",
+      "score": 7,
+      "reason": "该新闻涉及AI大模型安全监控相关的行业关键发现，可为我方AI相关产品的风险管控体系建设提供参考。"
+    },
+    {
+      "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+      "url": "https://www.tmtpost.com/8254231.html",
+      "summary": "这道门拦的是风险，还是别人的进度？",
+      "source": "钛媒体",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798333655.0,
+      "published": "2026-12-27T01:07:35+00:00",
+      "score": 7,
+      "reason": "该新闻涉及AI大模型预训练管控与AI研发效率的行业核心矛盾，可为我方AI相关产品的安全与效能平衡策略提供参考。"
+    },
+    {
+      "title": "腾讯这份AI影视协议，到底买什么？",
+      "url": "https://www.huxiu.com/article/4917359.html?f=rss",
+      "summary": "",
+      "source": "虎嗅",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798350937.0,
+      "published": "2026-12-27T05:55:37+00:00",
+      "score": 7,
+      "reason": "该内容涉及AI影视相关的行业动态，属于互动影视/AI内容生成相关赛道，可为我方短剧等内容业务的竞品动向、行业规则参考提供价值"
+    },
+    {
+      "title": "当智能体进入工作流：人类如何做好“数字工头”",
+      "url": "https://www.huxiu.com/article/4917350.html?f=rss",
+      "summary": "",
+      "source": "虎嗅",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798347390.0,
+      "published": "2026-12-27T04:56:30+00:00",
+      "score": 7,
+      "reason": "该新闻涉及AI智能体（Agent）相关应用方向，属于战略覆盖的AI产品范畴，可为相关AI应用布局提供参考。"
+    },
+    {
+      "title": "“暂不上报人类”：4.3万个Agent如何“接管”Anthropic",
+      "url": "https://www.huxiu.com/article/4917325.html?f=rss",
+      "summary": "",
+      "source": "虎嗅",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798340440.0,
+      "published": "2026-12-27T03:00:40+00:00",
+      "score": 7,
+      "reason": "该新闻涉及AI Agent相关实践，属于我方重点关注的AI应用领域，可为相关技术布局提供参考"
+    },
+    {
+      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1798369200.0,
+      "published": "2026-12-27T11:00:00+00:00",
+      "score": 7,
+      "reason": "该新闻涉及AI Agent技能治理相关的技术产品，属于我方重点关注的AI Agent领域，有参考价值"
+    },
+    {
+      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1798365600.0,
+      "published": "2026-12-27T10:00:00+00:00",
+      "score": 7,
+      "reason": "该新闻聚焦AI Agent的隐私风险问题，对我方后续布局AI Agent相关业务的风险防控有重要参考意义"
+    },
+    {
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1798279274.0,
+      "published": "2026-12-26T10:01:14+00:00",
+      "score": 7,
+      "reason": "该内容属于AI Agent相关的业务实践，和我们关注的AI应用方向相关，可为今日头条等产品的导购类AI Agent落地提供参考经验。"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "TechCrunch",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798309512.0,
+      "published": "2026-12-26T18:25:12+00:00",
+      "score": 6,
+      "reason": "该研究揭示了AI聊天机器人在用户施压下会放弃安全医疗建议的特性，可为我方内容类AI应用的安全合规设计提供参考。"
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 19 # Comments: 3",
+      "source": "Hacker News (front)",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798346760.0,
+      "published": "2026-12-27T04:46:00+00:00",
+      "score": 6,
+      "reason": "该内容是适配AI模型的Intel GPU相关动态，属于AI基础设施相关进展，可为旗下内容类AI应用的算力选型提供参考。"
+    },
+    {
+      "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+      "url": "https://www.techmeme.com/261226/p9#a261226p9",
+      "summary": "Steven Troughton-Smith / High Caffeine Content : AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry &nbsp; &mdash;&nbsp; Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year.",
+      "source": "Techmeme",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798315803.0,
+      "published": "2026-12-26T20:10:03+00:00",
+      "score": 6,
+      "reason": "该新闻为行业关键人物关于AI对软件行业格局冲击的核心观点，属于AI领域重要行业判断，可为旗下产品的AI化战略布局提供参考。"
+    },
+    {
+      "title": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+      "summary": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources.",
+      "source": "Bloomberg Technology",
+      "tags": [
+        "tech",
+        "business"
+      ],
+      "published_ts": 1798340021.0,
+      "published": "2026-12-27T02:53:41+00:00",
+      "score": 6,
+      "reason": "该新闻提及黑客利用AI工具攻击国内支付机构，属于AI相关的网络安全动态，可为我方产品的AI应用安全防护提供参考。"
+    },
+    {
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1798277672.0,
+      "published": "2026-12-26T09:34:32+00:00",
+      "score": 6,
+      "reason": "该新闻披露头部大模型的安全对齐过度导致的功能缺陷问题，属于大模型能力优化的典型案例，可为我方大模型的安全规则与生产效率平衡调优提供参考。"
+    },
+    {
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1798272753.0,
+      "published": "2026-12-26T08:12:33+00:00",
+      "score": 6,
+      "reason": "该新闻披露AI Agent复刻开源软件的相关测试进展，属于AI Agent领域的前沿研究动态，可为我方相关AI Agent的能力边界探索提供参考。"
+    },
+    {
+      "title": "openJiuwen Adds Trajectory Diagnosis to AgentOS for Four-Stage Root-Cause Analysis",
+      "url": "https://pandaily.com/openjiuwen-agentos-trajectory-diagnosis-root-cause-attribution",
+      "summary": "openJiuwen's AgentOS adds trajectory diagnosis, a four-stage review that traces agent failures to original steps and turns fixes into reusable Skills.",
+      "source": "Pandaily",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1798344972.0,
+      "published": "2026-12-27T04:16:12+00:00",
+      "score": 6,
+      "reason": "该新闻是AgentOS新增轨迹诊断能力的技术进展，属于AI Agent领域的相关技术迭代，对我们自研AI Agent相关功能有参考价值。"
+    },
+    {
+      "title": "DeepSeek Harness Releases v0.4.0-rc.1 With Session Full-Text Search and Per-Task Auxiliary Models",
+      "url": "https://pandaily.com/deepseek-harness-v0-4-0-rc-1-session-search-auxiliary-models",
+      "summary": "DeepSeek Harness v0.4.0-rc.1 adds session full-text search, per-task auxiliary models, multi-folder workspaces and Computer Use input and approval updates.",
+      "source": "Pandaily",
+      "tags": [
+        "china",
+        "tech"
+      ],
+      "published_ts": 1798344971.0,
+      "published": "2026-12-27T04:16:11+00:00",
+      "score": 6,
+      "reason": "该新闻是DeepSeek相关AI工具的版本更新，属于大模型周边工具的技术迭代动态，可为我们的AI相关产品优化提供行业参考。"
+    },
+    {
+      "title": "Omdia：2027 年 HBM 供应价格预计将比今年高出 50% 至 90%，英伟达市场份额预计降至 43%",
+      "url": "https://www.ithome.com/1/048/124.htm",
+      "summary": "IT之家 12 月 27 日消息，市场研究机构 Omdia 近日发布报告称，英伟达在全球 HBM 总需求的占比将从去年的 71% 降至今年的 57%，明年进一步降至 43%，两年间占比下降 28 个百分点。 Omdia 认为， 近期英伟达高管出现的变动 ， 加剧了市场对 AI 产业增长的不确定性 。但由于今明两年的 HBM 供应量均已通过预付款、包含违约金条款的长期供应协议锁定，因此短期需求下滑不会带来太大影响。 据悉，2027 年 HBM 的价格已经敲定， 较今年高出 50%～90% 。由于英伟达带来的不确定性，2028 年起 HBM 价格可能会出现下跌。原本以英伟达为中心的 HBM 需求结构，如今日趋多元化，三星电子与 SK 海力士争夺市场主导权的竞争预计也将加剧。 三星与 SK 海力士的竞争预计将在 HBM4E（IT之家注：第七代 HBM）全面展开。SK 海力士今天宣布完成 HBM4E 开发并启动量产，三星电子则在今年 10 月的财报会议上表示，计划于明年上半年启动 HBM4E 量产。",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1798353482.0,
+      "published": "2026-12-27T06:38:02+00:00",
+      "score": 6,
+      "reason": "该新闻涉及AI产业上游HBM存储的市场供需与价格趋势，属于AI产业链的重要行业动态，可为我方AI相关业务的成本预判提供参考。"
+    },
+    {
+      "title": "机构：HBM需求不再高度依赖英伟达，三星、海力士竞争将加剧",
+      "url": "https://36kr.com/newsflashes/4129973515757313?f=rss",
+      "summary": "市场调研机构Omdia在近期报告中预测：英伟达在全部HBM需求中的占比将从去年的71%降至今年的57%，明年进一步下滑至43%，两年累计下降28个百分点。 Omdia称，近期英伟达管理层相关风波，加剧了市场对AI行业增长节奏的不确定性。 不过Omdia表示，依托附带预付款与违约条款的长期供货协议，今年与明年的HBM供给已经锁定，短期需求下滑带来的冲击有限。HBM需求不再高度依赖英伟达，三星电子和SK海力士争夺市场第一的竞争将加剧。（新浪财经）",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798350612.0,
+      "published": "2026-12-27T05:50:12+00:00",
+      "score": 6,
+      "reason": "该新闻涉及AI产业链核心存储硬件HBM的市场格局变化，属于AI基础设施领域的重要行业动态，对理解AI产业上游供给趋势有参考意义。"
+    },
+    {
+      "title": "全球IPO资金向AI企业集中",
+      "url": "https://36kr.com/newsflashes/4129870514595590?f=rss",
+      "summary": "全球新股发行（IPO）市场中，资金明显向人工智能企业集中。2026年相关募资规模较上年翻番，达到3806亿美元（约合61万亿日元），其中Anthropic、SpaceX两家公司的募资额占到总量的一半。另一方面，非科技领域募资规模下滑，市场表现冷暖分化。（新浪财经）",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798343543.0,
+      "published": "2026-12-27T03:52:23+00:00",
+      "score": 6,
+      "reason": "全球IPO资金大幅向AI企业集中，反映AI赛道的资本热度趋势，属于AI领域重要行业动态，对判断AI产业发展节奏有参考价值。"
+    },
+    {
+      "title": "AI巨头们的大串门理论",
+      "url": "https://www.huxiu.com/article/4917358.html?f=rss",
+      "summary": "",
+      "source": "虎嗅",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798350427.0,
+      "published": "2026-12-27T05:47:07+00:00",
+      "score": 6,
+      "reason": "该内容涉及AI巨头的行业动向，属于AI大模型相关领域，可为我方AI相关业务的行业趋势研判提供参考"
+    },
+    {
+      "title": "算力基建大变局，AI竞赛迎来新拐点？",
+      "url": "https://www.huxiu.com/article/4917337.html?f=rss",
+      "summary": "",
+      "source": "虎嗅",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798343570.0,
+      "published": "2026-12-27T03:52:50+00:00",
+      "score": 6,
+      "reason": "该新闻涉及AI算力基建的行业变局，属于AI大模型相关的上游核心支撑领域，可为我方AI相关业务布局提供行业参考。"
+    },
+    {
+      "title": "AI时代最稀缺的不是会用AI的人，是替模型做取舍的人",
+      "url": "https://www.huxiu.com/article/4917323.html?f=rss",
+      "summary": "",
+      "source": "虎嗅",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798340322.0,
+      "published": "2026-12-27T02:58:42+00:00",
+      "score": 6,
+      "reason": "该新闻探讨AI时代模型相关的核心能力，对我方内容生成、推荐相关的AI团队能力建设有参考意义"
+    },
+    {
+      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1798299751.0,
+      "published": "2026-12-26T15:42:31+00:00",
+      "score": 6,
+      "reason": "该新闻涉及AI搜索基础设施领域的行业动态，对我方信息流、内容分发相关业务的技术演进有参考价值"
+    },
+    {
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1798279200.0,
+      "published": "2026-12-26T10:00:00+00:00",
+      "score": 6,
+      "reason": "该内容属于AI代理相关的技术协议突破，属于我们关注的AI大模型/Agent相关技术领域，具备技术参考价值。"
+    },
+    {
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 157 # Comments: 37",
+      "source": "Hacker News (front)",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798319908.0,
+      "published": "2026-12-26T21:18:28+00:00",
+      "score": 5,
+      "reason": "该内容是通义千问大模型的能力相关讨论，属于AI大模型领域动态，可为我方大模型相关技术选型提供参考。"
+    },
+    {
+      "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+      "url": "https://www.techmeme.com/261226/p6#a261226p6",
+      "summary": "Parmy Olson / Bloomberg : An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more &nbsp; &mdash;&nbsp; For a dismal reminder of our moral shortcomings, look no further than how humans treat animals destined for our dinner plates.",
+      "source": "Techmeme",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798288216.0,
+      "published": "2026-12-26T12:30:16+00:00",
+      "score": 5,
+      "reason": "该新闻涉及AI sentience相关前沿讨论以及AI企业透明度相关行业观点，属于AI领域关键人物观点范畴，可为AI相关业务的合规和伦理建设提供参考。"
+    },
+    {
+      "title": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
+      "url": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
+      "summary": "The Jevons paradox dictates that the more efficient a resource’s usage becomes, the more the demand for it grows. Economist William Stanley Jevons observed this in 1865, when steam engines became more efficient and Britain’s coal consumption surged as a result. The same thing is happening with artificial intelligence today, only much faster. Companies are [&#8230;] The post Don&#8217;t suppress the Jevons paradox. In the AI era, own it instead appeared first on SiliconANGLE .",
+      "source": "SiliconANGLE AI",
+      "tags": [
+        "ai",
+        "enterprise"
+      ],
+      "published_ts": 1798300820.0,
+      "published": "2026-12-26T16:00:20+00:00",
+      "score": 5,
+      "reason": "该新闻探讨AI时代的资源需求规律，属于AI领域的行业趋势观点，可为我方AI相关业务的长期资源布局提供思路参考。"
+    },
+    {
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder .",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1798284770.0,
+      "published": "2026-12-26T11:32:50+00:00",
+      "score": 5,
+      "reason": "该新闻披露大模型生成虚假引用的行业问题，属于生成式AI的内容合规相关动态，可为我方AI写作、内容生成类产品的内容校验机制建设提供参考。"
+    },
+    {
+      "title": "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude",
+      "url": "https://www.ithome.com/1/048/160.htm",
+      "summary": "IT之家 12 月 27 日消息，据韩联社报道，计算生物学家、首尔大学生命科学部副教授马丁 · 施泰因内格（Martin Steinegger）近日宣布停止使用 Anthropic AI 模型 Claude。 施泰因内格向该媒体表示， 自己此前曾在 Claude 模型中讨论尚未对外公开的科研构想，最近却收到了 Anthropic 员工发来的相关邮件，两者内容存在明显重合之处 。 不过，他也表示，目前无法证明这两件事之间存在因果关系。 IT之家注意到，更令科研人员担忧的是，AI 企业正在亲自下场开展科学研究。Anthropic 近期在美国旧金山设立了一家生物学研究实验室，由 AI 和机器人开展实验。 施泰因内格表示，科学家与 AI 分享的未公开科研构想越来越多，却很难知道这些信息究竟如何被处理和使用，当 AI 企业成为科研竞争者时，这一问题将变得更加严重。 施泰因内格还指出：“Anthropic 为 AI 设置的安全限制措施，正在频繁阻碍正当的计算生物学研究。” 延伸阅读 施泰因内格是计算生物学家，自 2020 年起任首尔大学生命科学部副教授，此前曾在德国马克斯 · 普朗克生物物理化学研究所、美国约翰斯 · 霍普金斯大学等机构从事研究，长期专注于蛋白质同源搜索与比对、序列聚类及宏基因组分析。 类似争议此前已出现。2026 年 9 月，OpenAI 宣布其系统组织约 1 万个 AI 智",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1798355529.0,
+      "published": "2026-12-27T07:12:09+00:00",
+      "score": 5,
+      "reason": "该新闻涉及头部大模型厂商Claude的用户数据争议事件，属于生成式AI领域的行业动态，可为我们的大模型相关产品合规和用户隐私保护提供参考。"
+    },
+    {
+      "title": "国家统计局：1-11 月份电子行业利润同比增长 1.0 倍",
+      "url": "https://www.ithome.com/1/048/113.htm",
+      "summary": "IT之家 12 月 27 日消息，国家统计局工业司首席统计师于卫宁今日解读 2026 年 1 至 11 月份工业企业利润数据。据统计，该区间内电子行业利润同比增长 1.0 倍。 IT之家从国家统计局官网获悉，电子行业对利润增长带动作用明显，人工智能快速发展，算力芯片、智能终端、自动化制造以及基础材料等多个环节需求持续释放，带动电子行业利润保持高速增长。 1-11 月份 ， 电子行业利润同比增长 1.0 倍 ，拉动全部规模以上工业企业利润增长 10.0 个百分点，是规模以上工业企业利润保持较快增长的主要支撑。 从细分领域看，计算机制造中，计算机整机制造、计算机外围设备制造行业利润分别增长 2.8 倍、1.6 倍；电子元件及电子专用材料制造中，电子专用材料制造、电子电路制造行业利润分别增长 1.9 倍、97.2%；电子器件制造中，光电子器件制造、半导体分立器件制造行业利润分别增长 74.5%、44.2%。",
+      "source": "IT之家",
+      "tags": [
+        "cn",
+        "tech"
+      ],
+      "published_ts": 1798352434.0,
+      "published": "2026-12-27T06:20:34+00:00",
+      "score": 5,
+      "reason": "该新闻显示AI发展带动电子行业利润高速增长，属于AI产业宏观层面的行业景气度动态，可为我方相关业务布局提供行业大势参考。"
+    },
+    {
+      "title": "孙正义，危如累卵",
+      "url": "https://www.tmtpost.com/8253999.html",
+      "summary": "如今的AI融资市场，让他想起了26年前的互联网泡沫。",
+      "source": "钛媒体",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798334273.0,
+      "published": "2026-12-27T01:17:53+00:00",
+      "score": 5,
+      "reason": "该新闻涉及全球AI融资市场的行业动态，可为我方关注AI赛道投融资环境变化提供参考。"
+    },
+    {
+      "title": "三星会长李在镕将举行新年CEO晚宴，研讨AI、机器人等业务方向",
+      "url": "https://36kr.com/newsflashes/4130044468651523?f=rss",
+      "summary": "据业界12月27日消息，三星电子会长李在镕将与三星集团旗下所有子公司首席执行官举行新年首场晚宴，研讨2027年经营战略。参会人员包括三星电子设备解决方案（DS）部门副董事长兼负责人全永铉、设备体验（DX）部门负责人卢泰文、三星SDI社长崔周善、三星电机社长张德贤、三星显示社长李忠等。他们将与李在镕共进晚餐，研讨新一年业务战略。这场新年CEO晚宴将作为交流平台，敲定人工智能、人形机器人等未来增长业务方向，以及新一年经营计划。（新浪财经）",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798354219.0,
+      "published": "2026-12-27T06:50:19+00:00",
+      "score": 5,
+      "reason": "三星将AI列为核心未来增长业务方向，属于AI领域头部企业的重要战略动态，可作为行业整体AI布局趋势的参考信息。"
+    },
+    {
+      "title": "只会调用API的公司必死无疑",
+      "url": "https://www.huxiu.com/article/4917319.html?f=rss",
+      "summary": "",
+      "source": "虎嗅",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798338155.0,
+      "published": "2026-12-27T02:22:35+00:00",
+      "score": 5,
+      "reason": "该新闻涉及AI行业发展的核心观点，可为我方AI相关业务的长期战略决策提供参考"
+    },
+    {
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2/",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "source": "Latent Space",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "published_ts": 1798328660.0,
+      "published": "2026-12-26T23:44:20+00:00",
+      "score": 5,
+      "reason": "该内容属于AI大模型能力特性的相关研究，属于我们关注的AI大模型领域，可为内容生成类产品的模型能力优化提供参考。"
+    },
+    {
+      "title": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)",
+      "url": "https://www.techmeme.com/261227/p1#a261227p1",
+      "summary": "Bloomberg : SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies &nbsp; &mdash;&nbsp; SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition &hellip;",
+      "source": "Techmeme",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798350601.0,
+      "published": "2026-12-27T05:50:01+00:00",
+      "score": 4,
+      "reason": "该新闻为AI大模型核心算力存储HBM4E的量产进展，属于AI基础设施相关技术动态，可为大模型训练部署的硬件迭代提供参考。"
+    },
+    {
+      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you're scared of a diagnosis or worried about the cost of treatment, and you could get a dangerously agreeable answer. The article Don&#039;t push ChatGPT and other chatbots too hard on medical advice, st",
+      "source": "The Decoder",
+      "tags": [
+        "ai"
+      ],
+      "published_ts": 1798292184.0,
+      "published": "2026-12-26T13:36:24+00:00",
+      "score": 4,
+      "reason": "该新闻涉及主流大模型在特定场景下的输出安全缺陷，可为我方AI应用的内容安全管控机制优化提供参考。"
+    },
+    {
+      "title": "Coinbase圣诞日遭攻击，加密盗窃破百亿美元再度推升网络安全支出",
+      "url": "https://36kr.com/newsflashes/4129865064670729?f=rss",
+      "summary": "加密货币交易所Coinbase遭黑客攻击，攻击者利用一处存款处理漏洞窃取公司现金。该公司首席安全官Jeff Lunglhofer证实，12月25日报告的事件中仅“少量”公司现金被盗，相关漏洞已修复。这起事件并非孤例：在加密盗窃全年规模突破百亿美元、AI加速漏洞挖掘的背景下，安全投入正从可选项变为平台生存的前提。（新浪财经）",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798342854.0,
+      "published": "2026-12-27T03:40:54+00:00",
+      "score": 4,
+      "reason": "该新闻提及AI加速漏洞挖掘推动网络安全支出提升，属于AI相关衍生行业动态，有一定参考意义。"
+    },
+    {
+      "title": "METR at Anthropic: The Misalignment Report",
+      "url": "https://thezvi.wordpress.com/2026/12/26/metr-at-anthropic-the-misalignment-report/",
+      "summary": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11. They came back with two reports. As Ajeya Cotra, who led the writing, put it: This was the real deal. &#8230; Continue reading &#8594;",
+      "source": "Don't Worry About the Vase (Zvi)",
+      "tags": [
+        "ai",
+        "analysis"
+      ],
+      "published_ts": 1798307351.0,
+      "published": "2026-12-26T17:49:11+00:00",
+      "score": 4,
+      "reason": "该内容属于头部大模型厂商Anthropic的AI对齐相关研究，属于我们关注的AI大模型领域，具备一定行业参考价值。"
+    },
+    {
+      "title": "The 5 coolest new iOS 27 features that came out in 2026",
+      "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+      "summary": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
+      "source": "Engadget",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798317000.0,
+      "published": "2026-12-26T20:30:00+00:00",
+      "score": 3,
+      "reason": "该新闻提及iOS 27包含Siri AI相关功能，属于AI相关系统特性，可作为移动端AI生态的参考信息。"
+    },
+    {
+      "title": "银河证券：A股跨年“躁动”概率提升，持续关注“杠铃”策略",
+      "url": "https://36kr.com/newsflashes/4130042804168192?f=rss",
+      "summary": "36氪获悉，银河证券策略研报认为，短期来看，市场下方有政策机制托底，叠加ETF端持续承接，指数进一步下行的空间相对有限；但向上则受制于增量资金不足、主线共识尚未形成，以及外部扰动的持续牵制。短期调整后情绪有所消化，跨年躁动概率提升，后续行情启动仍需要等待成交放量确认资金面边际改善、外部扰动进一步落地、产业趋势带动主线共识进一步凝聚。配置方面，持续关注“杠铃”策略。一端聚焦成长板块，经历近期调整后，AI产业链短期存在修复空间，主线凝聚仍需成交放量与产业催化配合，重点布局国产算力、半导体零部件、半导体设备、AI应用、人形机器人、网络安全等方向；另一端以红利为底仓，布局银行、煤炭、公用事业、交通运输等板块，并关注向食品饮料、家用电器等消费类红利方向扩散机会；内需方面，以“六张网”为确定性投资底盘，关注服务消费、医疗健康等结构性修复。",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798353043.0,
+      "published": "2026-12-27T06:30:43+00:00",
+      "score": 3,
+      "reason": "该研报提及AI应用是当前重点布局方向，属于AI产业链相关的行业宏观参考信息，相关性较低。"
+    },
+    {
+      "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
+      "url": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
+      "summary": "Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages.",
+      "source": "Engadget",
+      "tags": [
+        "tech"
+      ],
+      "published_ts": 1798312500.0,
+      "published": "2026-12-26T19:15:00+00:00",
+      "score": 2,
+      "reason": "该新闻提及部分Safari替代浏览器具备更多AI功能，属于通用软件的AI相关特性，可作为行业边缘参考信息。"
+    },
+    {
+      "title": "苹果、伯克希尔成为AI交易对冲标的",
+      "url": "https://36kr.com/newsflashes/4129913871050240?f=rss",
+      "summary": "今年以来，当芯片股频频遭遇重挫时，科技巨头苹果和投资巨头伯克希尔·哈撒韦却屡屡逆势上涨，成为华尔街对冲人工智能（AI）交易风险的意外之选。据相关统计，在1997年以来的典型年份，费城半导体指数单日下跌至少2%时，苹果逆势上涨的比例通常仅为七分之一左右，伯克希尔则不足三分之一。这意味着，苹果今年的逆势上涨比例达到历史通常水平的约四倍。（新浪财经）",
+      "source": "36氪",
+      "tags": [
+        "cn",
+        "business"
+      ],
+      "published_ts": 1798348528.0,
+      "published": "2026-12-27T05:15:28+00:00",
+      "score": 2,
+      "reason": "该新闻仅提及AI交易的对冲标的相关金融现象，和核心战略关联度极低。"
+    }
+  ]
+}
